@@ -1,0 +1,56 @@
+{
+  "id": "https://pupstabile.com/",
+  "name": "pup.STABILE | Architectural Cyber-Trance",
+  "short_name": "pup.STABILE",
+  "description": "Official portal of pup.STABILE. Stream SYSTEM CRASH & Era 2 singles Faux RESPECT and Euphorically Bound—plus countdown to Least Privileged Heart (Jan 8, 2027).",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#05070c",
+  "theme_color": "#05070c",
+  "categories": [
+    "music",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Stream Euphorically Bound",
+      "short_name": "Euphorically Bound",
+      "description": "Stream Era 2 Single 2 on Spotify, Apple Music & more",
+      "url": "/#hero"
+    },
+    {
+      "name": "The System Tetrad",
+      "short_name": "Albums",
+      "description": "Explore the 4-album pup.STABILE catalog",
+      "url": "/#albums"
+    },
+    {
+      "name": "A&R / EPK One-Sheet",
+      "short_name": "EPK",
+      "description": "Open the technical A&R and press dossier",
+      "url": "/#epk-modal"
+    }
+  ]
+}
