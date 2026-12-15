@@ -4,24 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>pup.STABILE | Architectural Cyber-Trance // Official Portal</title>
-    <meta name="description" content="Official portal of pup.STABILE. Architectural Cyber-Trance and 126–132 BPM progressive house & vocal trance anchored by a rare E2–C#4 bass-baritone vocal register. Produced in Tallinn, Estonia.">
+    <meta name="description" content="Official portal of pup.STABILE. Architectural Cyber-Trance and 126–132 BPM progressive house & vocal trance anchored by a rare E2–C#4 bass-baritone vocal register. Stream Euphorically Bound now & countdown to Least Privileged Heart (Jan 8, 2027).">
+
+    <link rel="canonical" href="https://pupstabile.com/">
+    <meta name="theme-color" content="#05070c">
 
     <!-- Open Graph / Facebook / Discord / iMessage Meta Tags -->
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
     <meta property="og:url" content="https://pupstabile.com/">
     <meta property="og:site_name" content="pup.STABILE Official Portal">
-    <meta property="og:title" content="pup.STABILE | Architectural Cyber-Trance // Official Portal">
-    <meta property="og:description" content="Driving 126–132 BPM progressive house & cyber-trance anchored by a rare E2–C#4 bass-baritone vocal register. Stream 'SYSTEM CRASH' & Era 2 singles 'Faux RESPECT' and 'Euphorically Bound'—written & produced in Tallinn, Estonia.">
-    <meta property="og:image" content="https://pupstabile.com/pupstabile_profile_photo_v2.png">
-    <meta property="og:image:alt" content="pup.STABILE Official Artist Portrait">
+    <meta property="og:title" content="pup.STABILE | Euphorically Bound (Out Now) // Era 2: SYSTEM RESTORE">
+    <meta property="og:description" content="Stream 'Euphorically Bound' & 'Faux RESPECT' now—driving 126–132 BPM progressive vocal trance anchored by a rare E2–C#4 bass-baritone vocal. Next single: 'Least Privileged Heart' drops Jan 8, 2027. Produced in Tallinn, Estonia.">
+    <meta property="og:image" content="https://pupstabile.com/og-era2.jpg">
+    <meta property="og:image:secure_url" content="https://pupstabile.com/og-era2.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="pup.STABILE — Euphorically Bound (Out Now) and Era 2: SYSTEM RESTORE preview card">
 
     <!-- Twitter / X Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://pupstabile.com/">
-    <meta name="twitter:title" content="pup.STABILE | Architectural Cyber-Trance // Official Portal">
-    <meta name="twitter:description" content="Driving 126–132 BPM progressive house & cyber-trance anchored by a rare E2–C#4 bass-baritone vocal register. Written & produced in Tallinn, Estonia.">
-    <meta name="twitter:image" content="https://pupstabile.com/pupstabile_profile_photo_v2.png">
-    
+    <meta name="twitter:title" content="pup.STABILE | Euphorically Bound (Out Now) // Era 2: SYSTEM RESTORE">
+    <meta name="twitter:description" content="Stream 'Euphorically Bound' & 'Faux RESPECT' now—126–132 BPM Architectural Cyber-Trance with a rare E2–C#4 bass-baritone vocal. 'Least Privileged Heart' drops Jan 8, 2027.">
+    <meta name="twitter:image" content="https://pupstabile.com/og-era2.jpg">
+    <meta name="twitter:image:alt" content="pup.STABILE — Euphorically Bound (Out Now) and Era 2: SYSTEM RESTORE preview card">
+
     <!-- Custom Favicon Suite Links -->
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
@@ -97,7 +106,13 @@
         {
           "@type": "MusicRecording",
           "name": "Euphorically Bound",
-          "url": "https://release.landr.com/059442241625"
+          "url": "https://release.landr.com/059442520102"
+        },
+        {
+          "@type": "MusicRecording",
+          "name": "Least Privileged Heart (No Longer My Address)",
+          "datePublished": "2027-01-08",
+          "url": "https://pupstabile.com/#albums"
         },
         {
           "@type": "MusicRecording",
@@ -122,7 +137,7 @@
       ]
     }
     </script>
-    
+
     <style>
         :root {
             --bg-dark: #05070c;
@@ -144,12 +159,42 @@
             --glow-gold: 0 0 18px rgba(255, 215, 0, 0.3);
             --glow-pink: 0 0 18px rgba(255, 51, 102, 0.35);
         }
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 122px;
+        }
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
         }
-        
+        iframe {
+            border: 0;
+        }
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+        .section-header-center {
+            text-align: center;
+        }
+        .section-header-center .section-desc {
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .hero-logo-heading {
+            margin: 0;
+            padding: 0;
+            line-height: 1;
+        }
+
         /* STREAMLINED HERO LAUNCHPAD STYLES */
         .hero-stream-launchpad {
             margin-top: 8px;
@@ -190,6 +235,44 @@
             background: rgba(255, 85, 0, 0.08);
             box-shadow: var(--glow-orange);
         }
+        .launchpad-card.active-release-gold {
+            border-color: var(--accent-gold);
+            background: rgba(255, 215, 0, 0.09);
+            box-shadow: var(--glow-gold);
+        }
+        .launchpad-card.upcoming-release {
+            border-color: rgba(255, 51, 102, 0.45);
+            background: rgba(255, 51, 102, 0.06);
+        }
+        .launchpad-card.upcoming-release:hover {
+            border-color: var(--accent-pink);
+            box-shadow: var(--glow-pink);
+        }
+        .badge-pink { color: var(--accent-pink); }
+        .btn-dsp.pink {
+            background: rgba(255, 51, 102, 0.16);
+            border-color: var(--accent-pink);
+            color: var(--accent-pink);
+        }
+        .btn-dsp.pink:hover {
+            background: var(--accent-pink);
+            color: #fff;
+            box-shadow: var(--glow-pink);
+            transform: translateY(-2px);
+        }
+        .btn-dsp.share-btn {
+            cursor: pointer;
+            font-family: 'Space Mono', monospace;
+            border-color: rgba(0, 242, 242, 0.35);
+            color: var(--accent-cyan);
+        }
+        .btn-dsp.share-btn:hover {
+            background: var(--accent-cyan);
+            border-color: var(--accent-cyan);
+            color: #000;
+            box-shadow: var(--glow-cyan);
+            transform: translateY(-2px);
+        }
         .card-header {
             display: flex;
             flex-direction: column;
@@ -204,7 +287,7 @@
         .badge-cyan { color: var(--accent-cyan); }
         .badge-orange { color: var(--accent-orange); }
         .badge-gold { color: var(--accent-gold); }
-        
+
         .card-song-title {
             font-size: 0.95rem;
             font-weight: 700;
@@ -270,20 +353,11 @@
         }
 
         /* Custom Scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: var(--bg-dark);
-        }
-        ::-webkit-scrollbar-thumb {
-            background: rgba(0, 242, 242, 0.3);
-            border-radius: 4px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: var(--accent-cyan);
-            box-shadow: var(--glow-cyan);
-        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--bg-dark); }
+        ::-webkit-scrollbar-thumb { background: rgba(0, 242, 242, 0.3); border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--accent-cyan); box-shadow: var(--glow-cyan); }
+
         body {
             font-family: 'Inter', sans-serif;
             background-color: var(--bg-dark);
@@ -307,9 +381,7 @@
             font-family: 'Space Grotesk', sans-serif;
             letter-spacing: -0.02em;
         }
-        .mono {
-            font-family: 'Space Mono', monospace;
-        }
+        .mono { font-family: 'Space Mono', monospace; }
         a {
             color: var(--accent-cyan);
             text-decoration: none;
@@ -324,21 +396,30 @@
             margin: 0 auto;
             padding: 0 24px;
         }
-        /* Top Terminal Ticker Banner */
+
+        /* Top Terminal Ticker Banner (Fixed flush above header) */
         .terminal-banner {
-            background: rgba(0, 242, 242, 0.05);
-            border-bottom: 1px solid rgba(0, 242, 242, 0.2);
-            padding: 6px 0;
-            font-size: 0.75rem;
+            background: rgba(5, 7, 12, 0.96);
+            border-bottom: 1px solid rgba(0, 242, 242, 0.25);
+            height: 30px;
+            line-height: 30px;
+            font-size: 0.74rem;
             color: var(--accent-cyan);
             white-space: nowrap;
             overflow: hidden;
-            position: relative;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
             z-index: 1001;
         }
         .ticker-text {
             display: inline-block;
-            animation: ticker 28s linear infinite;
+            animation: ticker 34s linear infinite;
+            will-change: transform;
+        }
+        .terminal-banner:hover .ticker-text {
+            animation-play-state: paused;
         }
         @keyframes ticker {
             0% { transform: translateX(100%); }
@@ -473,7 +554,7 @@
             -webkit-text-stroke: 1px rgba(0, 242, 242, 0.85);
             filter: drop-shadow(var(--glow-cyan));
         }
-        
+
         /* INLINE PROFILE FRAME WITH HERO SOCIAL ICONS */
         .profile-section-wrapper {
             display: flex;
@@ -518,9 +599,7 @@
             object-fit: cover;
             transition: all 0.5s ease;
         }
-        .profile-container:hover .profile-img {
-            transform: scale(1.06);
-        }
+        .profile-container:hover .profile-img { transform: scale(1.06); }
 
         /* HERO EMBEDDED SOCIAL GLYPH BUTTONS UNDER HEADSHOT */
         .hero-social-links {
@@ -542,10 +621,7 @@
             transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
             backdrop-filter: blur(8px);
         }
-        .social-icon-btn:hover {
-            transform: translateY(-3px);
-            color: #fff;
-        }
+        .social-icon-btn:hover { transform: translateY(-3px); color: #fff; }
         .social-icon-btn.yt:hover { border-color: #ff0000; color: #ff0000; box-shadow: 0 0 14px rgba(255,0,0,0.5); }
         .social-icon-btn.ig:hover { border-color: #e1306c; color: #e1306c; box-shadow: 0 0 14px rgba(225,48,108,0.5); }
         .social-icon-btn.tt:hover { border-color: #00f2fe; color: #00f2fe; box-shadow: -2px 0 12px rgba(0,242,254,0.6), 2px 0 12px rgba(254,44,85,0.6); }
@@ -556,21 +632,9 @@
         .social-icon-btn.sc:hover { border-color: #ff5500; color: #ff5500; box-shadow: 0 0 14px rgba(255,85,0,0.5); }
         .social-icon-btn.mc:hover { border-color: #5000ff; color: #5000ff; box-shadow: 0 0 14px rgba(80,0,255,0.5); }
 
-        .hero-subtitle {
-            font-size: 1.15rem;
-            color: var(--text-muted);
-            font-weight: 500;
-        }
-        .hero-desc {
-            color: var(--text-muted);
-            font-size: 1.02rem;
-        }
-        .hero-cta {
-            display: flex;
-            gap: 14px;
-            margin-top: 8px;
-            flex-wrap: wrap;
-        }
+        .hero-subtitle { font-size: 1.15rem; color: var(--text-muted); font-weight: 500; }
+        .hero-desc { color: var(--text-muted); font-size: 1.02rem; }
+        .hero-cta { display: flex; gap: 14px; margin-top: 8px; flex-wrap: wrap; }
         .btn {
             display: inline-flex;
             align-items: center;
@@ -627,16 +691,10 @@
             cursor: default;
             user-select: none;
         }
-        .album-status-badge.purple {
-            color: var(--accent-purple);
-            border: 1px dashed rgba(157, 78, 221, 0.45);
-        }
-        .album-status-badge.gold {
-            color: var(--accent-gold);
-            border: 1px dashed rgba(255, 215, 0, 0.45);
-        }
+        .album-status-badge.purple { color: var(--accent-purple); border: 1px dashed rgba(157, 78, 221, 0.45); }
+        .album-status-badge.gold { color: var(--accent-gold); border: 1px dashed rgba(255, 215, 0, 0.45); }
 
-        /* STANDOUT ALBUM PRE-SAVE BUTTON */
+        /* STANDOUT ALBUM CTA BUTTON */
         .btn-album-presave {
             position: relative;
             margin-top: 6px;
@@ -695,9 +753,7 @@
             backdrop-filter: blur(10px);
             transition: all 0.3s ease;
         }
-        .spotify-player-wrapper:hover {
-            border-color: var(--accent-cyan);
-        }
+        .spotify-player-wrapper:hover { border-color: var(--accent-cyan); }
         .spotify-player-header {
             display: flex;
             justify-content: space-between;
@@ -727,31 +783,15 @@
             padding-bottom: 12px;
             margin-bottom: 18px;
         }
-        .panel-dot-group {
-            display: flex;
-            gap: 6px;
-        }
-        .panel-dot {
-            width: 10px;
-            height: 10px;
-            border-radius: 50%;
-        }
+        .panel-dot-group { display: flex; gap: 6px; }
+        .panel-dot { width: 10px; height: 10px; border-radius: 50%; }
         .panel-dot:nth-child(1) { background-color: var(--accent-orange); }
         .panel-dot:nth-child(2) { background-color: var(--accent-gold); }
         .panel-dot:nth-child(3) { background-color: var(--accent-cyan); }
-        
-        .diagnostic-line {
-            font-size: 0.85rem;
-            margin-bottom: 8px;
-            color: var(--text-muted);
-        }
-        .diagnostic-line span.label {
-            color: var(--accent-cyan);
-        }
-        .diagnostic-line span.value {
-            color: #fff;
-            font-weight: 600;
-        }
+
+        .diagnostic-line { font-size: 0.85rem; margin-bottom: 8px; color: var(--text-muted); }
+        .diagnostic-line span.label { color: var(--accent-cyan); }
+        .diagnostic-line span.value { color: #fff; font-weight: 600; }
 
         /* REAL-TIME COUNTDOWN CLOCKS GRID */
         .countdown-grid {
@@ -777,13 +817,8 @@
         .clock-widget.w-purple { border-left-color: var(--accent-purple); }
         .clock-widget.w-pink { border-left-color: var(--accent-pink); }
         .clock-widget.w-gold { border-left-color: var(--accent-gold); }
-        
-        .clock-info {
-            display: flex;
-            flex-direction: column;
-            gap: 2px;
-            text-align: left;
-        }
+
+        .clock-info { display: flex; flex-direction: column; gap: 2px; text-align: left; }
         .clock-label {
             font-size: 0.72rem;
             text-transform: uppercase;
@@ -791,11 +826,7 @@
             color: var(--text-muted);
             font-weight: bold;
         }
-        .clock-sub {
-            font-size: 0.75rem;
-            color: rgba(240, 243, 248, 0.85);
-            font-weight: 600;
-        }
+        .clock-sub { font-size: 0.75rem; color: rgba(240, 243, 248, 0.85); font-weight: 600; }
         .clock-timer {
             font-family: 'Space Mono', monospace;
             font-size: 1.0rem;
@@ -836,10 +867,7 @@
             100% { height: 18px; }
         }
 
-        section {
-            padding: 90px 0;
-            position: relative;
-        }
+        section { padding: 90px 0; position: relative; }
         .section-title {
             font-size: 2.8rem;
             font-weight: 700;
@@ -847,16 +875,8 @@
             margin-bottom: 14px;
             color: #fff;
         }
-        .section-title span {
-            color: var(--accent-cyan);
-            text-shadow: var(--glow-cyan);
-        }
-        .section-desc {
-            color: var(--text-muted);
-            font-size: 1.1rem;
-            max-width: 650px;
-            margin-bottom: 50px;
-        }
+        .section-title span { color: var(--accent-cyan); text-shadow: var(--glow-cyan); }
+        .section-desc { color: var(--text-muted); font-size: 1.1rem; max-width: 650px; margin-bottom: 50px; }
 
         /* 4-COLUMN GLASSMORPHIC ALBUMS GRID (THE SYSTEM TETRAD) */
         .albums-grid {
@@ -873,33 +893,11 @@
             box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
             transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
         }
-        .album-card {
-            padding: 20px;
-            display: flex;
-            flex-direction: column;
-            height: 100%;
-        }
-        /* INDIVIDUAL HOVER COLORS FOR THE SYSTEM TETRAD */
-        .album-card.a-cyan:hover {
-            border-color: var(--accent-cyan);
-            box-shadow: var(--glow-cyan);
-            transform: translateY(-5px);
-        }
-        .album-card.a-orange:hover {
-            border-color: var(--accent-orange);
-            box-shadow: var(--glow-orange);
-            transform: translateY(-5px);
-        }
-        .album-card.a-purple:hover {
-            border-color: var(--accent-purple);
-            box-shadow: var(--glow-purple);
-            transform: translateY(-5px);
-        }
-        .album-card.a-gold:hover {
-            border-color: var(--accent-gold);
-            box-shadow: var(--glow-gold);
-            transform: translateY(-5px);
-        }
+        .album-card { padding: 20px; display: flex; flex-direction: column; height: 100%; }
+        .album-card.a-cyan:hover { border-color: var(--accent-cyan); box-shadow: var(--glow-cyan); transform: translateY(-5px); }
+        .album-card.a-orange:hover { border-color: var(--accent-orange); box-shadow: var(--glow-orange); transform: translateY(-5px); }
+        .album-card.a-purple:hover { border-color: var(--accent-purple); box-shadow: var(--glow-purple); transform: translateY(-5px); }
+        .album-card.a-gold:hover { border-color: var(--accent-gold); box-shadow: var(--glow-gold); transform: translateY(-5px); }
 
         .album-art-container {
             width: 100%;
@@ -910,15 +908,8 @@
             margin-bottom: 16px;
             position: relative;
         }
-        .album-art {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.5s ease;
-        }
-        .album-card:hover .album-art {
-            transform: scale(1.05);
-        }
+        .album-art { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+        .album-card:hover .album-art { transform: scale(1.05); }
         .album-glow-badge {
             position: absolute;
             top: 10px;
@@ -937,12 +928,7 @@
         .a-purple .album-glow-badge { border-color: var(--accent-purple); color: var(--accent-purple); }
         .a-gold .album-glow-badge { border-color: var(--accent-gold); color: var(--accent-gold); }
 
-        .album-card h3 {
-            font-size: 1.35rem;
-            color: #fff;
-            margin-bottom: 4px;
-            text-transform: uppercase;
-        }
+        .album-card h3 { font-size: 1.35rem; color: #fff; margin-bottom: 4px; text-transform: uppercase; }
         .album-subtitle {
             font-size: 0.8rem;
             text-transform: uppercase;
@@ -975,18 +961,12 @@
             transition: all 0.2s ease;
         }
         .track-row:last-child { border-bottom: none; }
-        .track-row::before {
-            content: '▶';
-            font-size: 0.6rem;
-            margin-right: 8px;
-            color: var(--accent-cyan);
-            opacity: 0.6;
-        }
+        .track-row::before { content: '▶'; font-size: 0.6rem; margin-right: 8px; color: var(--accent-cyan); opacity: 0.6; }
         .a-orange .track-row::before { color: var(--accent-orange); }
         .a-purple .track-row::before { color: var(--accent-purple); }
         .a-gold .track-row::before { color: var(--accent-gold); }
         .track-row:hover { color: #fff; padding-left: 3px; }
-        
+
         /* Interactive Live Single Rows in Tracklist */
         .track-row.live-single {
             border: 1px dashed var(--accent-cyan);
@@ -1028,13 +1008,8 @@
         .track-row.live-single-4 .track-title { color: var(--accent-pink); font-weight: bold; }
         .track-row.live-single-4::before { content: '🚨'; opacity: 1; }
 
-        /* VISUAL TRANSMISSIONS (ERA 2 FEATURED CANVAS ROW + ERA 1 4-ACROSS ROW + YOUTUBE EMBEDS) */
-        .transmissions-grid {
-            display: flex;
-            flex-direction: column;
-            gap: 36px;
-            align-items: center;
-        }
+        /* VISUAL TRANSMISSIONS */
+        .transmissions-grid { display: flex; flex-direction: column; gap: 36px; align-items: center; }
         .canvas-era-label {
             font-family: 'Space Mono', monospace;
             font-size: 0.78rem;
@@ -1074,9 +1049,7 @@
             cursor: pointer;
             transition: transform 0.35s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.35s ease;
         }
-        .canvas-phone-mockup:hover {
-            transform: translateY(-8px) scale(1.02);
-        }
+        .canvas-phone-mockup:hover { transform: translateY(-8px) scale(1.02); }
         .canvas-spotify-pill {
             position: absolute;
             top: 12px;
@@ -1102,17 +1075,8 @@
             opacity: 1;
             box-shadow: 0 0 12px rgba(29, 185, 84, 0.6);
         }
-        .canvas-video {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-        .youtube-embeds-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 24px;
-            width: 100%;
-        }
+        .canvas-video { width: 100%; height: 100%; object-fit: cover; }
+        .youtube-embeds-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; width: 100%; }
         .youtube-embed-card {
             width: 100%;
             background: var(--bg-glass);
@@ -1124,20 +1088,11 @@
             flex-direction: column;
             justify-content: space-between;
         }
-        .youtube-embed-card.album-stream {
-            border-color: var(--accent-orange);
-            box-shadow: var(--glow-orange);
-        }
+        .youtube-embed-card.album-stream { border-color: var(--accent-orange); box-shadow: var(--glow-orange); }
 
-        /* RELOCATION TIMELINE WITH GLASSY CITY HOVER CARDS */
-        .timeline-card {
-            padding: 40px;
-        }
-        .timeline {
-            position: relative;
-            max-width: 850px;
-            margin: 0 auto;
-        }
+        /* RELOCATION TIMELINE */
+        .timeline-card { padding: 40px; }
+        .timeline { position: relative; max-width: 850px; margin: 0 auto; }
         .timeline::before {
             content: '';
             position: absolute;
@@ -1178,7 +1133,6 @@
         .timeline-item:nth-child(5) .timeline-dot { border-color: var(--accent-cyan); box-shadow: var(--glow-cyan); }
         .timeline-item:nth-child(even) .timeline-dot { left: -8px; }
 
-        /* GLASSY CITY HOVER BOX */
         .timeline-box {
             background: var(--bg-glass);
             border: 1px solid var(--border-color);
@@ -1197,89 +1151,35 @@
         .timeline-item:nth-child(4) .timeline-box:hover { border-color: var(--accent-gold); box-shadow: var(--glow-gold); }
         .timeline-item:nth-child(5) .timeline-box:hover { border-color: var(--accent-cyan); box-shadow: var(--glow-cyan); }
 
-        .timeline-year {
-            font-size: 0.8rem;
-            font-weight: 700;
-            color: var(--accent-cyan);
-            margin-bottom: 4px;
-        }
+        .timeline-year { font-size: 0.8rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 4px; }
         .timeline-item:nth-child(2) .timeline-year { color: var(--accent-orange); }
         .timeline-item:nth-child(3) .timeline-year { color: var(--accent-purple); }
         .timeline-item:nth-child(4) .timeline-year { color: var(--accent-gold); }
-        .timeline-location {
-            font-size: 1.25rem;
-            font-weight: 700;
-            color: #fff;
-            margin-bottom: 6px;
-        }
-        .timeline-body {
-            color: var(--text-muted);
-            font-size: 0.9rem;
-        }
+        .timeline-location { font-size: 1.25rem; font-weight: 700; color: #fff; margin-bottom: 6px; }
+        .timeline-body { color: var(--text-muted); font-size: 0.9rem; }
 
-        /* SOUND PROTOCOL CARDS 1-3 WITH DISTINCT HOVER COLORS */
-        .protocol-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
-        }
-        .protocol-card {
-            padding: 28px;
-            border-radius: 12px;
-            transition: all 0.35s ease;
-        }
+        /* SOUND PROTOCOL CARDS 1-3 */
+        .protocol-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+        .protocol-card { padding: 28px; border-radius: 12px; transition: all 0.35s ease; }
         .protocol-card.p-cyan { border: 1px solid rgba(0, 242, 242, 0.2); }
-        .protocol-card.p-cyan:hover {
-            border-color: var(--accent-cyan);
-            box-shadow: var(--glow-cyan);
-            transform: translateY(-4px);
-        }
+        .protocol-card.p-cyan:hover { border-color: var(--accent-cyan); box-shadow: var(--glow-cyan); transform: translateY(-4px); }
         .protocol-card.p-cyan .card-num { color: var(--accent-cyan); }
 
         .protocol-card.p-orange { border: 1px solid rgba(255, 85, 0, 0.2); }
-        .protocol-card.p-orange:hover {
-            border-color: var(--accent-orange);
-            box-shadow: var(--glow-orange);
-            transform: translateY(-4px);
-        }
+        .protocol-card.p-orange:hover { border-color: var(--accent-orange); box-shadow: var(--glow-orange); transform: translateY(-4px); }
         .protocol-card.p-orange .card-num { color: var(--accent-orange); }
 
         .protocol-card.p-purple { border: 1px solid rgba(157, 78, 221, 0.2); }
-        .protocol-card.p-purple:hover {
-            border-color: var(--accent-purple);
-            box-shadow: var(--glow-purple);
-            transform: translateY(-4px);
-        }
+        .protocol-card.p-purple:hover { border-color: var(--accent-purple); box-shadow: var(--glow-purple); transform: translateY(-4px); }
         .protocol-card.p-purple .card-num { color: var(--accent-purple); }
 
-        .card-num {
-            font-size: 0.8rem;
-            font-weight: bold;
-            margin-bottom: 10px;
-            letter-spacing: 2px;
-        }
-        .protocol-card h3 {
-            font-size: 1.3rem;
-            color: #fff;
-            margin-bottom: 10px;
-        }
-        .protocol-card p {
-            color: var(--text-muted);
-            font-size: 0.92rem;
-        }
+        .card-num { font-size: 0.8rem; font-weight: bold; margin-bottom: 10px; letter-spacing: 2px; }
+        .protocol-card h3 { font-size: 1.3rem; color: #fff; margin-bottom: 10px; }
+        .protocol-card p { color: var(--text-muted); font-size: 0.92rem; }
 
         /* ALL 20 ARTIST INSPIRATIONS TAG CLOUD */
-        .inspiration-card {
-            padding: 32px;
-            margin-top: 40px;
-        }
-        .tag-cloud {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 20px;
-            justify-content: center;
-        }
+        .inspiration-card { padding: 32px; margin-top: 40px; }
+        .tag-cloud { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; justify-content: center; }
         .tag {
             background: rgba(255, 255, 255, 0.03);
             border: 1px solid rgba(255, 255, 255, 0.08);
@@ -1294,12 +1194,7 @@
         }
 
         /* INTAKE PORTAL & FOOTER */
-        .connect-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 50px;
-            align-items: center;
-        }
+        .connect-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
         .alias-card {
             padding: 24px;
             display: flex;
@@ -1309,12 +1204,7 @@
             border: 1px solid var(--border-color);
             box-shadow: var(--glow-cyan);
         }
-        .alias-email {
-            font-family: 'Space Mono', monospace;
-            font-size: 1.15rem;
-            color: #fff;
-            font-weight: bold;
-        }
+        .alias-email { font-family: 'Space Mono', monospace; font-size: 1.15rem; color: #fff; font-weight: bold; }
         .copy-btn {
             background: rgba(255,255,255,0.06);
             border: 1px solid rgba(255,255,255,0.15);
@@ -1327,11 +1217,7 @@
             font-weight: bold;
             white-space: nowrap;
         }
-        .copy-btn:hover {
-            background: var(--accent-cyan);
-            color: var(--bg-dark);
-            box-shadow: var(--glow-cyan);
-        }
+        .copy-btn:hover { background: var(--accent-cyan); color: var(--bg-dark); box-shadow: var(--glow-cyan); }
 
         /* A&R / CURATOR ONE-SHEET MODAL OVERLAY */
         .epk-modal-overlay {
@@ -1349,9 +1235,7 @@
             justify-content: center;
             padding: 20px;
         }
-        .epk-modal-overlay.active {
-            display: flex;
-        }
+        .epk-modal-overlay.active { display: flex; }
         .epk-modal-box {
             background: rgba(10, 14, 26, 0.96);
             border: 2px solid var(--accent-purple);
@@ -1375,17 +1259,8 @@
             font-size: 0.75rem;
             transition: all 0.25s ease;
         }
-        .epk-modal-close:hover {
-            background: var(--accent-pink);
-            border-color: var(--accent-pink);
-            color: #fff;
-        }
-        .epk-spec-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 14px;
-            margin: 18px 0;
-        }
+        .epk-modal-close:hover { background: var(--accent-pink); border-color: var(--accent-pink); color: #fff; }
+        .epk-spec-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 18px 0; }
         .epk-spec-item {
             background: rgba(5, 7, 12, 0.8);
             border: 1px solid rgba(0, 242, 242, 0.2);
@@ -1401,11 +1276,7 @@
             letter-spacing: 1px;
             margin-bottom: 4px;
         }
-        .epk-spec-val {
-            font-size: 0.9rem;
-            color: #fff;
-            font-weight: 600;
-        }
+        .epk-spec-val { font-size: 0.9rem; color: #fff; font-weight: 600; }
 
         footer {
             background: #030408;
@@ -1450,19 +1321,9 @@
                 display: none;
                 padding: 16px 24px;
             }
-            header nav.mobile-open {
-                display: block;
-            }
-            header nav ul {
-                display: flex;
-                flex-direction: column;
-                gap: 14px;
-            }
-            header nav ul a {
-                display: block;
-                padding: 6px 0;
-                font-size: 0.95rem;
-            }
+            header nav.mobile-open { display: block; }
+            header nav ul { display: flex; flex-direction: column; gap: 14px; }
+            header nav ul a { display: block; padding: 6px 0; font-size: 0.95rem; }
             .hero h1 { font-size: 3.2rem; }
             .timeline::before { left: 20px; }
             .timeline-item { width: 100%; padding-left: 45px; padding-right: 0; text-align: left; }
@@ -1498,16 +1359,108 @@
                 margin: 10px auto;
             }
         }
+
+        /* Header Scroll Progress Indicator */
+        .scroll-progress-bar {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            height: 2px;
+            width: 0%;
+            background: linear-gradient(90deg, var(--accent-cyan), var(--accent-orange), var(--accent-pink));
+            box-shadow: 0 0 10px rgba(0, 242, 242, 0.7);
+            transition: width 0.08s linear;
+            pointer-events: none;
+        }
+
+        /* Upcoming Track Row Highlight */
+        .track-row.upcoming-single {
+            border: 1px dashed rgba(255, 51, 102, 0.65);
+            background: rgba(255, 51, 102, 0.07);
+            border-radius: 4px;
+            padding: 6px 8px;
+            margin: 2px 0;
+        }
+        .track-row.upcoming-single .track-title { color: var(--accent-pink); font-weight: 700; }
+        .track-row.upcoming-single::before { content: '⏳'; opacity: 1; }
+        .track-row[role="link"]:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
+
+        /* Body Lock When Modal Open */
+        body.modal-open { overflow: hidden; }
+
+        /* Cyber Toast Notification */
+        .cyber-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            background: rgba(5, 7, 12, 0.95);
+            border: 1px solid var(--accent-cyan);
+            color: var(--accent-cyan);
+            font-family: 'Space Mono', monospace;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            padding: 10px 18px;
+            border-radius: 6px;
+            box-shadow: var(--glow-cyan);
+            z-index: 3000;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.25s ease, transform 0.25s ease;
+        }
+        .cyber-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+        /* Floating Back-to-Top Terminal Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 950;
+            background: rgba(5, 7, 12, 0.9);
+            border: 1px solid var(--accent-cyan);
+            color: var(--accent-cyan);
+            font-family: 'Space Mono', monospace;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            padding: 10px 14px;
+            border-radius: 6px;
+            cursor: pointer;
+            backdrop-filter: blur(8px);
+            box-shadow: var(--glow-cyan);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(12px);
+            transition: all 0.25s ease;
+        }
+        .back-to-top.visible { opacity: 1; visibility: visible; transform: translateY(0); }
+        .back-to-top:hover { background: var(--accent-cyan); color: var(--bg-dark); transform: translateY(-2px); }
+
+        /* Subtle Scroll-Reveal Animation */
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.55s ease-out, transform 0.55s ease-out;
+        }
+        .reveal-on-scroll.revealed { opacity: 1; transform: translateY(0); }
+
+        /* Accessibility: Respect Reduced Motion Preferences */
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .ticker-text, .profile-glow, .badge-terminal span, .eq-bar, .btn-album-presave { animation: none !important; }
+            .reveal-on-scroll { opacity: 1 !important; transform: none !important; transition: none !important; }
+        }
     </style>
 </head>
 <body>
     <!-- Real-time Rainbow Matrix Background Canvas -->
-    <canvas id="matrix"></canvas>
+    <canvas id="matrix" aria-hidden="true"></canvas>
 
     <!-- Top Terminal Ticker Banner -->
-    <div class="terminal-banner mono">
+    <div class="terminal-banner mono" role="region" aria-label="Release Status Ticker">
         <div class="ticker-text">
-            &gt; SYSTEM RESTORE ERA ACTIVE // TALLINN NODE ONLINE &bull; ALBUM 1: SYSTEM CRASH, PT. 1 [OUT NOW] &bull; ERA 2 SINGLE 1: FAUX RESPECT (TURN THE LITES DOWN CUT) [OUT NOW] &bull; ERA 2 SINGLE 2: EUPHORICALLY BOUND [DROPS DEC 13 // PRE-SAVE NOW] &bull; ALBUM 2: SYSTEM RESTORE [Q1 2027] &bull; ARCHITECTURAL CYBER-TRANCE // 126–132 BPM // E2–C#4 BASS-BARITONE VOCAL &bull;
+            &gt; SYSTEM RESTORE ERA ACTIVE // TALLINN NODE ONLINE &bull; ALBUM 1: SYSTEM CRASH, PT. 1 [OUT NOW] &bull; ERA 2 SINGLE 1: FAUX RESPECT [OUT NOW] &bull; ERA 2 SINGLE 2: EUPHORICALLY BOUND [OUT NOW // STREAM NOW] &bull; ERA 2 SINGLE 3: LEAST PRIVILEGED HEART [DROPS JAN 8, 2027] &bull; ALBUM 2: SYSTEM RESTORE [Q1 2027] &bull; ARCHITECTURAL CYBER-TRANCE // 126–132 BPM // E2–C#4 BASS-BARITONE VOCAL &bull;
         </div>
     </div>
 
@@ -1528,6 +1481,7 @@
                 </ul>
             </nav>
         </div>
+        <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
     </header>
 
     <!-- Hero Sector -->
@@ -1535,8 +1489,11 @@
         <div class="container hero-grid">
             <div class="hero-text">
                 <div class="badge-terminal"><span></span>ERA 2: SYSTEM RESTORE // SEQUENCE ACTIVE</div>
-                <img src="pup_stabile_apple_music_artist_logo_v5_cropped.png" alt="pup.STABILE" class="hero-brand-logo">
-                
+                <h1 class="hero-logo-heading">
+                    <span class="sr-only">pup.STABILE — Architectural Cyber-Trance Official Portal</span>
+                    <img src="pup_stabile_apple_music_artist_logo_v5_cropped.png" alt="pup.STABILE" class="hero-brand-logo">
+                </h1>
+
                 <!-- INLINE PROFILE FRAME WITH SOCIAL EMBEDDED BUTTONS DIRECTLY UNDER HEADSHOT -->
                 <div class="profile-section-wrapper">
                     <div class="profile-wrapper">
@@ -1546,33 +1503,33 @@
                         </div>
                     </div>
 
-                    <!-- HERO SOCIAL GLYPH BUTTONS (WITH AMAZON MUSIC ADDED) -->
+                    <!-- HERO SOCIAL GLYPH BUTTONS -->
                     <div class="hero-social-links">
-                        <a href="https://open.spotify.com/artist/2vALW0nYzAkezZBVPSb4RP" target="_blank" rel="noopener" class="social-icon-btn sp" title="Spotify Artist Profile" data-goatcounter-click="social-spotify-artist-hero" data-goatcounter-title="Hero Spotify Artist Profile">
+                        <a href="https://open.spotify.com/artist/2vALW0nYzAkezZBVPSb4RP" target="_blank" rel="noopener noreferrer" class="social-icon-btn sp" title="Spotify Artist Profile" data-goatcounter-click="social-spotify-artist-hero" data-goatcounter-title="Hero Spotify Artist Profile">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.18-1.38-.72-.18-.6.18-1.2.72-1.38 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
                         </a>
-                        <a href="https://music.apple.com/us/artist/pup-stabile/6807095499" target="_blank" rel="noopener" class="social-icon-btn am" title="Apple Music Profile" data-goatcounter-click="social-apple-music-hero" data-goatcounter-title="Hero Apple Music Profile">
+                        <a href="https://music.apple.com/us/artist/pup-stabile/6807095499" target="_blank" rel="noopener noreferrer" class="social-icon-btn am" title="Apple Music Profile" data-goatcounter-click="social-apple-music-hero" data-goatcounter-title="Hero Apple Music Profile">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.32c.67-.82 1.13-1.97.99-3.12-1 .04-2.22.67-2.93 1.5-.64.74-1.2 1.92-1.05 3.06 1.12.09 2.27-.58 2.99-1.44z"/></svg>
                         </a>
-                        <a href="https://music.amazon.com/artists/B0HH9Z8QLZ" target="_blank" rel="noopener" class="social-icon-btn azm" title="Amazon Music Artist Profile" data-goatcounter-click="social-amazon-music-hero" data-goatcounter-title="Hero Amazon Music Profile">
+                        <a href="https://music.amazon.com/artists/B0HH9Z8QLZ" target="_blank" rel="noopener noreferrer" class="social-icon-btn azm" title="Amazon Music Artist Profile" data-goatcounter-click="social-amazon-music-hero" data-goatcounter-title="Hero Amazon Music Profile">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13.958 10.09c0 1.232.029 2.256-.591 3.351-.502.891-1.301 1.438-2.186 1.438-1.214 0-1.922-.924-1.922-2.292 0-2.692 2.415-3.182 4.7-3.182v.685zm3.186 7.705a.66.66 0 0 1-.753.074c-1.057-.878-1.246-1.285-1.825-2.121-1.745 1.778-2.981 2.31-5.242 2.31-2.676 0-4.76-1.651-4.76-4.956 0-2.581 1.399-4.337 3.39-5.197 1.725-.759 4.136-.895 5.983-1.104v-.412c0-.756.059-1.65-.386-2.303-.387-.585-1.127-.826-1.781-.826-1.21 0-2.288.62-2.551 1.906-.054.286-.263.568-.55.582l-3.073-.331c-.258-.058-.545-.267-.473-.662C5.826 1.282 9.106 0 12.017 0c1.487 0 3.431.396 4.603 1.522 1.487 1.388 1.345 3.24 1.345 5.257v4.761c0 1.431.594 2.059 1.153 2.832.196.275.24.605-.01.81-.624.521-1.732 1.488-2.342 2.03l-.002.001.38.582zM21.92 19.727c-2.607 1.925-6.389 2.95-9.644 2.95-4.565 0-8.675-1.687-11.785-4.494-.245-.221-.026-.522.268-.351 3.356 1.953 7.508 3.128 11.797 3.128 2.893 0 6.074-.6 9.001-1.842.441-.188.811.29.363.609zm1.087-1.24c-.333-.427-2.204-.202-3.046-.102-.255.031-.294-.191-.064-.352 1.491-1.048 3.937-.746 4.222-.394.286.355-.075 2.811-1.477 3.982-.215.18-.421.084-.325-.154.315-.787 1.023-2.553.69-2.98z"/></svg>
                         </a>
-                        <a href="https://www.youtube.com/@pup.STABILE" target="_blank" rel="noopener" class="social-icon-btn yt" title="YouTube Official Artist Channel" data-goatcounter-click="social-youtube-hero" data-goatcounter-title="Hero YouTube Link">
+                        <a href="https://www.youtube.com/@pup.STABILE" target="_blank" rel="noopener noreferrer" class="social-icon-btn yt" title="YouTube Official Artist Channel" data-goatcounter-click="social-youtube-hero" data-goatcounter-title="Hero YouTube Link">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
                         </a>
-                        <a href="https://www.tiktok.com/@pup.stabile" target="_blank" rel="noopener" class="social-icon-btn tt" title="TikTok Official Profile" data-goatcounter-click="social-tiktok-hero" data-goatcounter-title="Hero TikTok Link">
+                        <a href="https://www.tiktok.com/@pup.stabile" target="_blank" rel="noopener noreferrer" class="social-icon-btn tt" title="TikTok Official Profile" data-goatcounter-click="social-tiktok-hero" data-goatcounter-title="Hero TikTok Link">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
                         </a>
-                        <a href="https://instagram.com/pup.stabile" target="_blank" rel="noopener" class="social-icon-btn ig" title="Instagram" data-goatcounter-click="social-instagram-hero" data-goatcounter-title="Hero Instagram Link">
+                        <a href="https://instagram.com/pup.stabile" target="_blank" rel="noopener noreferrer" class="social-icon-btn ig" title="Instagram" data-goatcounter-click="social-instagram-hero" data-goatcounter-title="Hero Instagram Link">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
                         </a>
-                        <a href="https://www.facebook.com/profile.php?id=61594507853019" target="_blank" rel="noopener" class="social-icon-btn fb" title="Facebook" data-goatcounter-click="social-facebook-hero" data-goatcounter-title="Hero Facebook Link">
+                        <a href="https://www.facebook.com/profile.php?id=61594507853019" target="_blank" rel="noopener noreferrer" class="social-icon-btn fb" title="Facebook" data-goatcounter-click="social-facebook-hero" data-goatcounter-title="Hero Facebook Link">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v10.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
                         </a>
-                        <a href="https://soundcloud.com/pupstabile" target="_blank" rel="noopener" class="social-icon-btn sc" title="SoundCloud Artist Profile" data-goatcounter-click="social-soundcloud-hero" data-goatcounter-title="Hero SoundCloud Profile">
+                        <a href="https://soundcloud.com/pupstabile" target="_blank" rel="noopener noreferrer" class="social-icon-btn sc" title="SoundCloud Artist Profile" data-goatcounter-click="social-soundcloud-hero" data-goatcounter-title="Hero SoundCloud Profile">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M1.175 12.225a3.81 3.81 0 0 0 .396 1.737c.228.435.534.81.905 1.103.37.293.799.508 1.261.632.462.124.945.163 1.42.115V8.625a3.83 3.83 0 0 0-1.42.387 3.86 3.86 0 0 0-1.15 1.025 3.73 3.73 0 0 0-.687 1.488 3.93 3.93 0 0 0-.725.7zm3.982 3.588h1.226V7.472a3.8 3.8 0 0 0-1.226.23v10.111zm2.453 0h1.226V6.666a3.8 3.8 0 0 0-1.226.042v10.105zm2.453 0h1.226V6.289c-.396-.062-.803-.082-1.226-.062v10.586zm2.453 0h1.226V6.166a10.1 10.1 0 0 0-1.226.124v10.522zm2.453 0h1.226V6.789c-.407.124-.817.283-1.226.475v10.548zm2.453 0h.407c.877 0 1.723-.332 2.366-.928a3.25 3.25 0 0 0 1.002-2.316c0-.895-.357-1.748-.992-2.367a3.42 3.42 0 0 0-2.383-.984c-.218 0-.437.021-.652.062a5.45 5.45 0 0 0-5.068-3.322c-.63 0-1.25.105-1.838.31a5.48 5.48 0 0 0-1.554.897v11.188z"/></svg>
                         </a>
-                        <a href="https://www.mixcloud.com/pupSTABILE" target="_blank" rel="noopener" class="social-icon-btn mc" title="Mixcloud Profile" data-goatcounter-click="social-mixcloud-hero" data-goatcounter-title="Hero Mixcloud Profile">
+                        <a href="https://www.mixcloud.com/pupSTABILE" target="_blank" rel="noopener noreferrer" class="social-icon-btn mc" title="Mixcloud Profile" data-goatcounter-click="social-mixcloud-hero" data-goatcounter-title="Hero Mixcloud Profile">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M2.2 12c0 2.2 1.8 4 4 4h1.6v-2H6.2c-1.1 0-2-.9-2-2s.9-2 2-2h1.6V8H6.2c-2.2 0-4 1.8-4 4zm8.8 4h2l2.2-5.4 2.2 5.4h2l2.6-8h-2.1l-1.5 5.1-2.1-5.1h-2.2l-2.1 5.1-1.5-5.1H8.4l2.6 8zm-5.8 2H3.6c-.9 0-1.6-.7-1.6-1.6s.7-1.6 1.6-1.6h1.6v-2H3.6C1.6 12.8 0 14.4 0 16.4S1.6 20 3.6 20h1.6v-2z"/></svg>
                         </a>
                     </div>
@@ -1587,23 +1544,34 @@
                 <div class="hero-stream-launchpad">
                     <div class="launchpad-title mono">// PRIORITY ERA 2 LAUNCHPAD: SYSTEM RESTORE</div>
                     <div class="launchpad-grid">
+                        <div class="launchpad-card active-release-gold">
+                            <div class="card-header">
+                                <span class="card-badge badge-gold mono">ERA 2 // SINGLE 2 • NEW SINGLE OUT NOW</span>
+                                <span class="card-song-title">Euphorically Bound</span>
+                            </div>
+                            <div class="card-btn-group">
+                                <a href="https://release.landr.com/059442520102" target="_blank" rel="noopener noreferrer" class="btn-dsp gold" data-goatcounter-click="hero-launchpad-euphorically-bound" data-goatcounter-title="Hero Launchpad: Euphorically Bound Stream Now">✨ Stream Now</a>
+                                <button type="button" class="btn-dsp share-btn" onclick="shareRelease('Euphorically Bound', 'https://release.landr.com/059442520102')" title="Share Euphorically Bound" aria-label="Share Euphorically Bound link" data-goatcounter-click="hero-share-euphorically-bound" data-goatcounter-title="Shared Euphorically Bound Link">↗ Share</button>
+                            </div>
+                        </div>
+
                         <div class="launchpad-card active-release">
                             <div class="card-header">
                                 <span class="card-badge badge-orange mono">ERA 2 // SINGLE 1 • OUT NOW</span>
                                 <span class="card-song-title">Faux RESPECT (Turn the Lites Down Cut)</span>
                             </div>
                             <div class="card-btn-group">
-                                <a href="https://release.landr.com/059442161541" target="_blank" rel="noopener" class="btn-dsp orange" data-goatcounter-click="hero-launchpad-faux-respect" data-goatcounter-title="Hero Launchpad: Faux RESPECT">⚡ Stream Now</a>
+                                <a href="https://release.landr.com/059442161541" target="_blank" rel="noopener noreferrer" class="btn-dsp orange" data-goatcounter-click="hero-launchpad-faux-respect" data-goatcounter-title="Hero Launchpad: Faux RESPECT">⚡ Stream Now</a>
                             </div>
                         </div>
 
-                        <div class="launchpad-card">
+                        <div class="launchpad-card upcoming-release">
                             <div class="card-header">
-                                <span class="card-badge badge-gold mono">ERA 2 // SINGLE 2 • DROPS DEC 13</span>
-                                <span class="card-song-title">Euphorically Bound</span>
+                                <span class="card-badge badge-pink mono">ERA 2 // SINGLE 3 • DROPS JAN 8, 2027</span>
+                                <span class="card-song-title">Least Privileged Heart (No Longer My Address)</span>
                             </div>
                             <div class="card-btn-group">
-                                <a href="https://release.landr.com/059442241625" target="_blank" rel="noopener" class="btn-dsp gold" data-goatcounter-click="hero-launchpad-euphorically-bound" data-goatcounter-title="Hero Launchpad: Euphorically Bound Pre-Save">✨ Pre-Save</a>
+                                <a href="#connect" onclick="focusFanSignup()" class="btn-dsp pink" data-goatcounter-click="hero-launchpad-lph-notify" data-goatcounter-title="Hero Launchpad: Least Privileged Heart Notify">🔔 Notify Me</a>
                             </div>
                         </div>
                     </div>
@@ -1615,7 +1583,7 @@
                         <span>// LIVE STREAM DECK: OFFICIAL SPOTIFY TRANSMISSIONS</span>
                         <span style="color: #1db954;">● ACTIVE</span>
                     </div>
-                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/artist/2vALW0nYzAkezZBVPSb4RP?utm_source=generator&si=2eb6a467a20a4472" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    <iframe data-testid="embed-iframe" title="pup.STABILE Official Spotify Artist Player" style="border-radius:12px; border:0;" src="https://open.spotify.com/embed/artist/2vALW0nYzAkezZBVPSb4RP?utm_source=generator&si=2eb6a467a20a4472" width="100%" height="352" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
                 </div>
             </div>
 
@@ -1655,20 +1623,20 @@
                             <div class="clock-timer">LIVE NOW ⚡</div>
                         </div>
 
-                        <!-- Clock 3: Era 2 Single 2 Countdown -->
+                        <!-- Clock 3: Era 2 Single 2 Live -->
                         <div class="clock-widget w-gold">
                             <div class="clock-info">
                                 <span class="clock-label">ERA 2 // SINGLE 2: EUPHORICALLY BOUND</span>
-                                <span class="clock-sub">Global Release // Dec 13</span>
+                                <span class="clock-sub">New Single // Out Now</span>
                             </div>
-                            <div class="clock-timer" id="euphoricallyTimer">00d 00h 00m 00s</div>
+                            <div class="clock-timer">LIVE NOW ✨</div>
                         </div>
 
-                        <!-- Clock 4: Era 2 Single 3 New Year's Window -->
+                        <!-- Clock 4: Era 2 Single 3 Countdown (Least Privileged Heart) -->
                         <div class="clock-widget w-pink">
                             <div class="clock-info">
-                                <span class="clock-label">ERA 2 // SINGLE 3: [TBA]</span>
-                                <span class="clock-sub">New Year's Drop // Jan 2027</span>
+                                <span class="clock-label">ERA 2 // SINGLE 3: LEAST PRIVILEGED HEART</span>
+                                <span class="clock-sub">Global Release // Jan 8, 2027</span>
                             </div>
                             <div class="clock-timer" id="single3Era2Timer">00d 00h 00m 00s</div>
                         </div>
@@ -1698,12 +1666,12 @@
     <!-- ALBUM TETRAD SECTION (4-ALBUM UNIVERSE ARCHITECTURE) -->
     <section id="albums">
         <div class="container">
-            <center>
+            <div class="section-header-center">
                 <h2 class="section-title">The System <span>Tetrad</span></h2>
                 <p class="section-desc">
                     A grand 49-track master collection mapping an unfiltered journey from West Coast trauma to sovereign Baltic resolution in Tallinn, Estonia.
                 </p>
-            </center>
+            </div>
 
             <div class="albums-grid">
                 <!-- Card 1: SYSTEM CRASH (Cyber Cyan Glow) -->
@@ -1714,37 +1682,35 @@
                     </div>
                     <h3>System Crash</h3>
                     <div class="album-subtitle font-tech">The Descent</div>
-                    
+
                     <div class="track-scroller">
-                        <div class="track-row live-single-3" onclick="trackAndOpen('https://open.spotify.com/track/7pGreqDi9iWhasfH6oiFwu?si=66109c5d838b4ee8', 'tracklist-single-3-black-cloud', 'Tracklist Click: Single 3 Black Cloud')" style="cursor: pointer;" title="Stream on Spotify"><span class="track-title">Black Cloud (The Filter)</span></div>
+                        <div class="track-row live-single-3" role="link" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();trackAndOpen('https://open.spotify.com/track/7pGreqDi9iWhasfH6oiFwu?si=66109c5d838b4ee8', 'tracklist-single-3-black-cloud', 'Tracklist Click: Single 3 Black Cloud');}" onclick="trackAndOpen('https://open.spotify.com/track/7pGreqDi9iWhasfH6oiFwu?si=66109c5d838b4ee8', 'tracklist-single-3-black-cloud', 'Tracklist Click: Single 3 Black Cloud')" style="cursor: pointer;" title="Stream on Spotify"><span class="track-title">Black Cloud (The Filter)</span></div>
                         <div class="track-row"><span class="track-title">Trickle Down (Faceplanted)</span></div>
                         <div class="track-row"><span class="track-title">Metrics &amp; Needles</span></div>
                         <div class="track-row"><span class="track-title">One-Way Glass (Watch Me Bloom)</span></div>
                         <div class="track-row"><span class="track-title">Anxiety (The Outside Variable)</span></div>
-                        <div class="track-row live-single-4" onclick="trackAndOpen('https://open.spotify.com/track/5il2zy8aAS8kkAYI5gGvic?si=d704fe5a11f34e96', 'tracklist-single-4-relapse', 'Tracklist Click: Single 4 Relapse')" style="cursor: pointer;" title="Stream on Spotify"><span class="track-title">Relapse (The Rage-Baited Mind)</span></div>
+                        <div class="track-row live-single-4" role="link" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();trackAndOpen('https://open.spotify.com/track/5il2zy8aAS8kkAYI5gGvic?si=d704fe5a11f34e96', 'tracklist-single-4-relapse', 'Tracklist Click: Single 4 Relapse');}" onclick="trackAndOpen('https://open.spotify.com/track/5il2zy8aAS8kkAYI5gGvic?si=d704fe5a11f34e96', 'tracklist-single-4-relapse', 'Tracklist Click: Single 4 Relapse')" style="cursor: pointer;" title="Stream on Spotify"><span class="track-title">Relapse (The Rage-Baited Mind)</span></div>
                         <div class="track-row"><span class="track-title">Counting all the bruises</span></div>
                         <div class="track-row"><span class="track-title">The Light I left Behind</span></div>
-                        <div class="track-row live-single" onclick="trackAndOpen('https://open.spotify.com/track/0OtrH7bAQAMrQ7OmDMam2y?si=3f9bc037cabb4ef0', 'tracklist-single-1-scars', 'Tracklist Click: Single 1 Scars into Thunder')" style="cursor: pointer;" title="Stream on Spotify"><span class="track-title">Scars into Thunder</span></div>
-                        <div class="track-row live-single-2" onclick="trackAndOpen('https://open.spotify.com/track/7fEgWI0mP3q0x1bcN6YpGU?si=dc17c4b184d64ff4', 'tracklist-single-2-not-done-yet', 'Tracklist Click: Single 2 Im Not Done Yet')" style="cursor: pointer;" title="Stream on Spotify"><span class="track-title">I'm Not Done Yet!</span></div>
+                        <div class="track-row live-single" role="link" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();trackAndOpen('https://open.spotify.com/track/0OtrH7bAQAMrQ7OmDMam2y?si=3f9bc037cabb4ef0', 'tracklist-single-1-scars', 'Tracklist Click: Single 1 Scars into Thunder');}" onclick="trackAndOpen('https://open.spotify.com/track/0OtrH7bAQAMrQ7OmDMam2y?si=3f9bc037cabb4ef0', 'tracklist-single-1-scars', 'Tracklist Click: Single 1 Scars into Thunder')" style="cursor: pointer;" title="Stream on Spotify"><span class="track-title">Scars into Thunder</span></div>
+                        <div class="track-row live-single-2" role="link" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();trackAndOpen('https://open.spotify.com/track/7fEgWI0mP3q0x1bcN6YpGU?si=dc17c4b184d64ff4', 'tracklist-single-2-not-done-yet', 'Tracklist Click: Single 2 Im Not Done Yet');}" onclick="trackAndOpen('https://open.spotify.com/track/7fEgWI0mP3q0x1bcN6YpGU?si=dc17c4b184d64ff4', 'tracklist-single-2-not-done-yet', 'Tracklist Click: Single 2 Im Not Done Yet')" style="cursor: pointer;" title="Stream on Spotify"><span class="track-title">I'm Not Done Yet!</span></div>
                         <div class="track-row"><span class="track-title">Nostalgic (Down my Spine)</span></div>
                         <div class="track-row"><span class="track-title">The Angst Synapses</span></div>
                     </div>
 
-                    <!-- DIRECT SPOTIFY TRACK LINKS FOR ALL 4 AVAILABLE SINGLES + FULL ALBUM CTA -->
                     <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 8px;">
-                        <a href="https://open.spotify.com/track/0OtrH7bAQAMrQ7OmDMam2y?si=3f9bc037cabb4ef0" data-goatcounter-click="spotify-btn-single-1-scars" data-goatcounter-title="Spotify Button: Single 1 Scars into Thunder" class="btn btn-secondary" style="padding: 8px 10px; width: 100%; text-align: center; font-size: 0.75rem; border-color: var(--accent-cyan); color: var(--accent-cyan);" target="_blank" rel="noopener">🔥 Single 1: "Scars into Thunder"</a>
-                        <a href="https://open.spotify.com/track/7fEgWI0mP3q0x1bcN6YpGU?si=dc17c4b184d64ff4" data-goatcounter-click="spotify-btn-single-2-not-done-yet" data-goatcounter-title="Spotify Button: Single 2 Im Not Done Yet" class="btn btn-primary" style="padding: 8px 10px; width: 100%; text-align: center; font-size: 0.75rem; background-color: var(--accent-orange); border-color: var(--accent-orange);" target="_blank" rel="noopener">⚡ Single 2: "I'm Not Done Yet!"</a>
-                        <a href="https://open.spotify.com/track/7pGreqDi9iWhasfH6oiFwu?si=66109c5d838b4ee8" data-goatcounter-click="spotify-btn-single-3-black-cloud" data-goatcounter-title="Spotify Button: Single 3 Black Cloud" class="btn btn-primary" style="padding: 8px 10px; width: 100%; text-align: center; font-size: 0.75rem; background-color: var(--accent-gold); border-color: var(--accent-gold); color: #000; font-weight: bold;" target="_blank" rel="noopener">⚡ Single 3: "Black Cloud (The Filter)"</a>
-                        <a href="https://open.spotify.com/track/5il2zy8aAS8kkAYI5gGvic?si=d704fe5a11f34e96" data-goatcounter-click="spotify-btn-single-4-relapse" data-goatcounter-title="Spotify Button: Single 4 Relapse" class="btn btn-primary" style="padding: 8px 10px; width: 100%; text-align: center; font-size: 0.75rem; background-color: var(--accent-pink); border-color: var(--accent-pink); color: #fff; box-shadow: var(--glow-pink); font-weight: bold;" target="_blank" rel="noopener">🚨 Single 4: "Relapse (Rage-Baited Mind)"</a>
-                        
-                        <a href="https://release.landr.com/991061592439" data-goatcounter-click="stream-album-1-system-crash" data-goatcounter-title="Full Album: SYSTEM CRASH Pt. 1 Out Now" class="btn-album-presave font-tech" target="_blank" rel="noopener">
+                        <a href="https://open.spotify.com/track/0OtrH7bAQAMrQ7OmDMam2y?si=3f9bc037cabb4ef0" data-goatcounter-click="spotify-btn-single-1-scars" data-goatcounter-title="Spotify Button: Single 1 Scars into Thunder" class="btn btn-secondary" style="padding: 8px 10px; width: 100%; text-align: center; font-size: 0.75rem; border-color: var(--accent-cyan); color: var(--accent-cyan);" target="_blank" rel="noopener noreferrer">🔥 Single 1: "Scars into Thunder"</a>
+                        <a href="https://open.spotify.com/track/7fEgWI0mP3q0x1bcN6YpGU?si=dc17c4b184d64ff4" data-goatcounter-click="spotify-btn-single-2-not-done-yet" data-goatcounter-title="Spotify Button: Single 2 Im Not Done Yet" class="btn btn-primary" style="padding: 8px 10px; width: 100%; text-align: center; font-size: 0.75rem; background-color: var(--accent-orange); border-color: var(--accent-orange);" target="_blank" rel="noopener noreferrer">⚡ Single 2: "I'm Not Done Yet!"</a>
+                        <a href="https://open.spotify.com/track/7pGreqDi9iWhasfH6oiFwu?si=66109c5d838b4ee8" data-goatcounter-click="spotify-btn-single-3-black-cloud" data-goatcounter-title="Spotify Button: Single 3 Black Cloud" class="btn btn-primary" style="padding: 8px 10px; width: 100%; text-align: center; font-size: 0.75rem; background-color: var(--accent-gold); border-color: var(--accent-gold); color: #000; font-weight: bold;" target="_blank" rel="noopener noreferrer">⚡ Single 3: "Black Cloud (The Filter)"</a>
+                        <a href="https://open.spotify.com/track/5il2zy8aAS8kkAYI5gGvic?si=d704fe5a11f34e96" data-goatcounter-click="spotify-btn-single-4-relapse" data-goatcounter-title="Spotify Button: Single 4 Relapse" class="btn btn-primary" style="padding: 8px 10px; width: 100%; text-align: center; font-size: 0.75rem; background-color: var(--accent-pink); border-color: var(--accent-pink); color: #fff; box-shadow: var(--glow-pink); font-weight: bold;" target="_blank" rel="noopener noreferrer">🚨 Single 4: "Relapse (Rage-Baited Mind)"</a>
+                        <a href="https://release.landr.com/991061592439" data-goatcounter-click="stream-album-1-system-crash" data-goatcounter-title="Full Album: SYSTEM CRASH Pt. 1 Out Now" class="btn-album-presave font-tech" target="_blank" rel="noopener noreferrer">
                             <span>💿 ALBUM: SYSTEM CRASH, PT. 1 OUT NOW!</span>
                             <span class="presave-sub">// STREAM THE FULL 12-TRACK LP NOW //</span>
                         </a>
                     </div>
                 </div>
 
-                <!-- Card 2: SYSTEM RESTORE (Neon Orange Glow — Updated 13-Track Sequence) -->
+                <!-- Card 2: SYSTEM RESTORE (Neon Orange Glow) -->
                 <div class="glass-card album-card a-orange">
                     <div class="album-art-container">
                         <img src="album2.jpg" alt="SYSTEM RESTORE Cover" class="album-art">
@@ -1752,33 +1718,33 @@
                     </div>
                     <h3>System Restore</h3>
                     <div class="album-subtitle font-tech">The Architecture</div>
-                    
+
                     <div class="track-scroller">
-                        <div class="track-row live-single-2" onclick="trackAndOpen('https://release.landr.com/059442161541', 'tracklist-era2-single-1-faux-respect', 'Tracklist Click: Faux RESPECT')" style="cursor: pointer;" title="Stream Faux RESPECT"><span class="track-title">Faux RESPECT (Turn the Lites Down Cut)</span></div>
+                        <div class="track-row live-single-2" role="link" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();trackAndOpen('https://release.landr.com/059442161541', 'tracklist-era2-single-1-faux-respect', 'Tracklist Click: Faux RESPECT');}" onclick="trackAndOpen('https://release.landr.com/059442161541', 'tracklist-era2-single-1-faux-respect', 'Tracklist Click: Faux RESPECT')" style="cursor: pointer;" title="Stream Faux RESPECT"><span class="track-title">Faux RESPECT (Turn the Lites Down Cut)</span></div>
                         <div class="track-row"><span class="track-title">Where the Machine Stops (Cold Boot)</span></div>
                         <div class="track-row"><span class="track-title">The Prescribed Matrix</span></div>
                         <div class="track-row"><span class="track-title">Collateral Light</span></div>
                         <div class="track-row"><span class="track-title">Selective Invasion (Becoming Strangers Again)</span></div>
-                        <div class="track-row"><span class="track-title">Least Privileged Heart (No Longer My Address)</span></div>
+                        <div class="track-row upcoming-single" title="Era 2 Single 3 — Drops January 8, 2027"><span class="track-title">Least Privileged Heart (No Longer My Address) [JAN 8]</span></div>
                         <div class="track-row"><span class="track-title">Fabricated Gravitas (Lucid Delirium)</span></div>
                         <div class="track-row"><span class="track-title">Access Revoked (I Broke Free)</span></div>
                         <div class="track-row"><span class="track-title">Legacy By Design</span></div>
                         <div class="track-row"><span class="track-title">Quantum Decrypt (Tamagotchi Heart)</span></div>
                         <div class="track-row"><span class="track-title">Under My Control (Explicit)</span></div>
-                        <div class="track-row live-single-3" onclick="trackAndOpen('https://release.landr.com/059442241625', 'tracklist-era2-single-2-euphorically-bound', 'Tracklist Click: Euphorically Bound Pre-Save')" style="cursor: pointer;" title="Pre-Save Euphorically Bound (Dec 13)"><span class="track-title">Euphorically Bound [Dec 13]</span></div>
+                        <div class="track-row live-single-3" role="link" tabindex="0" onclick="trackAndOpen('https://release.landr.com/059442520102', 'tracklist-era2-single-2-euphorically-bound', 'Tracklist Click: Euphorically Bound Stream Now')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();trackAndOpen('https://release.landr.com/059442520102', 'tracklist-era2-single-2-euphorically-bound', 'Tracklist Click: Euphorically Bound Stream Now');}" style="cursor: pointer;" title="Stream Euphorically Bound"><span class="track-title">Euphorically Bound [OUT NOW]</span></div>
                         <div class="track-row"><span class="track-title">New Found Strength</span></div>
                     </div>
 
                     <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 8px;">
-                        <a href="https://release.landr.com/059442161541" data-goatcounter-click="album2-btn-faux-respect" data-goatcounter-title="Album 2 Button: Stream Faux RESPECT" class="btn btn-primary" style="padding: 8px 10px; width: 100%; text-align: center; font-size: 0.75rem;" target="_blank" rel="noopener">⚡ Single 1: "Faux RESPECT" [LIVE]</a>
-                        <a href="https://release.landr.com/059442241625" data-goatcounter-click="album2-btn-euphorically-bound" data-goatcounter-title="Album 2 Button: Pre-Save Euphorically Bound" class="btn-album-presave font-tech" target="_blank" rel="noopener">
-                            <span>✨ PRE-SAVE: "EUPHORICALLY BOUND"</span>
-                            <span class="presave-sub">// SINGLE 2 DROPS DEC 13, 2026 //</span>
+                        <a href="https://release.landr.com/059442161541" data-goatcounter-click="album2-btn-faux-respect" data-goatcounter-title="Album 2 Button: Stream Faux RESPECT" class="btn btn-primary" style="padding: 8px 10px; width: 100%; text-align: center; font-size: 0.75rem;" target="_blank" rel="noopener noreferrer">⚡ Single 1: "Faux RESPECT" [LIVE]</a>
+                        <a href="https://release.landr.com/059442520102" data-goatcounter-click="album2-btn-euphorically-bound" data-goatcounter-title="Album 2 Button: Stream Euphorically Bound" class="btn-album-presave font-tech" target="_blank" rel="noopener noreferrer">
+                            <span>✨ STREAM NOW: "EUPHORICALLY BOUND"</span>
+                            <span class="presave-sub">// ERA 2 SINGLE 2 • OUT NOW //</span>
                         </a>
                     </div>
                 </div>
 
-                <!-- Card 3: SYSTEM ALIGNED (Electric Purple Glow — Deduplicated Tracklist) -->
+                <!-- Card 3: SYSTEM ALIGNED (Electric Purple Glow) -->
                 <div class="glass-card album-card a-purple">
                     <div class="album-art-container">
                         <img src="album3.jpg" alt="SYSTEM ALIGNED Cover" class="album-art">
@@ -1786,7 +1752,7 @@
                     </div>
                     <h3>System Aligned</h3>
                     <div class="album-subtitle font-tech">Internal Resolution</div>
-                    
+
                     <div class="track-scroller">
                         <div class="track-row"><span class="track-title">Anti-Anything (Firmware Upgrade)</span></div>
                         <div class="track-row"><span class="track-title">The Wrong Train (Expensive Goodbyes)</span></div>
@@ -1804,7 +1770,7 @@
                     <div class="album-status-badge purple">// VAULT LOCKED • 2027 //</div>
                 </div>
 
-                <!-- Card 4: SYSTEM OVERRIDE (Digital Gold Glow — Faux RESPECT Removed) -->
+                <!-- Card 4: SYSTEM OVERRIDE (Digital Gold Glow) -->
                 <div class="glass-card album-card a-gold">
                     <div class="album-art-container">
                         <img src="pup_stabile_album_4_system_override_cover_v2.jpg" alt="SYSTEM OVERRIDE Cover" class="album-art">
@@ -1812,7 +1778,7 @@
                     </div>
                     <h3>System Override</h3>
                     <div class="album-subtitle font-tech">External Sovereignty</div>
-                    
+
                     <div class="track-scroller">
                         <div class="track-row"><span class="track-title">Silence on the Line</span></div>
                         <div class="track-row"><span class="track-title">Deliciously Queer</span></div>
@@ -1833,21 +1799,20 @@
         </div>
     </section>
 
-    <!-- VISUAL TRANSMISSIONS (ERA 2 FEATURED CANVAS ROW + ERA 1 4-ACROSS ROW & SIDE-BY-SIDE YOUTUBE STREAMS) -->
+    <!-- VISUAL TRANSMISSIONS -->
     <section id="transmissions" style="background: rgba(0, 242, 242, 0.02); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
         <div class="container">
-            <center>
+            <div class="section-header-center">
                 <span class="font-tech" style="color: var(--accent-orange); text-shadow: var(--glow-orange); letter-spacing: 2px; font-size: 0.85rem; text-transform: uppercase;">Visual Transmissions</span>
                 <h2 class="section-title">Canvas &amp; <span>Lyric Streams</span></h2>
-                <p class="section-desc">Experience the visual narrative arc accompanying the music of pup.STABILE. Click any Spotify Canvas loop below to stream or pre-save that track directly.</p>
-            </center>
+                <p class="section-desc">Experience the visual narrative arc accompanying the music of pup.STABILE. Click any Spotify Canvas loop below to stream that track directly.</p>
+            </div>
 
             <div class="transmissions-grid">
                 <!-- ERA 2: SYSTEM RESTORE CANVAS SHOWCASE -->
                 <div class="canvas-era-label" style="color: var(--accent-orange);">// ERA 2 VISUALS: SYSTEM RESTORE</div>
                 <div class="canvas-grid-2">
-                    <!-- Era 2 Canvas 1: Faux RESPECT (fauxrespect.mp4) -->
-                    <a href="https://release.landr.com/059442161541" target="_blank" rel="noopener" class="canvas-phone-mockup" style="border-color: var(--accent-orange); box-shadow: var(--glow-orange);" title="Click to Stream 'Faux RESPECT (Turn the Lites Down Cut)'" data-goatcounter-click="canvas-click-era2-faux-respect" data-goatcounter-title="Canvas Video Click: Era 2 Faux RESPECT">
+                    <a href="https://release.landr.com/059442161541" target="_blank" rel="noopener noreferrer" class="canvas-phone-mockup" style="border-color: var(--accent-orange); box-shadow: var(--glow-orange);" title="Click to Stream 'Faux RESPECT (Turn the Lites Down Cut)'" data-goatcounter-click="canvas-click-era2-faux-respect" data-goatcounter-title="Canvas Video Click: Era 2 Faux RESPECT">
                         <span class="canvas-spotify-pill">↗ STREAM NOW</span>
                         <video class="canvas-video" autoplay loop muted playsinline poster="album2.jpg">
                             <source src="fauxrespect.mp4" type="video/mp4">
@@ -1855,9 +1820,8 @@
                         <div style="position: absolute; bottom: 8px; left: 0; width: 100%; text-align: center; background: rgba(0,0,0,0.82); color: var(--accent-orange); font-size: 0.62rem; font-family: 'Space Mono', monospace; font-weight: bold; padding: 5px 0;">ERA 2 // SINGLE 1: FAUX RESPECT</div>
                     </a>
 
-                    <!-- Era 2 Canvas 2: Euphorically Bound (Pre-Save Dec 13) -->
-                    <a href="https://release.landr.com/059442241625" target="_blank" rel="noopener" class="canvas-phone-mockup" style="border-color: var(--accent-gold); box-shadow: var(--glow-gold);" title="Click to Pre-Save 'Euphorically Bound' (Drops Dec 13)" data-goatcounter-click="canvas-click-era2-euphorically-bound" data-goatcounter-title="Canvas Video Click: Era 2 Euphorically Bound Pre-Save">
-                        <span class="canvas-spotify-pill">↗ PRE-SAVE DEC 13</span>
+                    <a href="https://release.landr.com/059442520102" target="_blank" rel="noopener noreferrer" class="canvas-phone-mockup" style="border-color: var(--accent-gold); box-shadow: var(--glow-gold);" title="Click to Stream 'Euphorically Bound'" data-goatcounter-click="canvas-click-era2-euphorically-bound" data-goatcounter-title="Canvas Video Click: Era 2 Euphorically Bound Stream Now">
+                        <span class="canvas-spotify-pill">↗ STREAM NOW</span>
                         <video class="canvas-video" autoplay loop muted playsinline poster="album2.jpg">
                             <source src="euphoricallybound.mp4" type="video/mp4">
                         </video>
@@ -1868,8 +1832,7 @@
                 <!-- ERA 1: SYSTEM CRASH, PT. 1 CANVAS ARCHIVE -->
                 <div class="canvas-era-label" style="color: var(--accent-cyan); margin-top: 8px;">// ERA 1 VISUALS: SYSTEM CRASH, PT. 1</div>
                 <div class="canvas-grid-4">
-                    <!-- Canvas Video 1: Single 1 (Scars Into Thunder - Cyber Cyan Border) -->
-                    <a href="https://open.spotify.com/track/0OtrH7bAQAMrQ7OmDMam2y?si=3f9bc037cabb4ef0" target="_blank" rel="noopener" class="canvas-phone-mockup" style="border-color: var(--accent-cyan); box-shadow: var(--glow-cyan);" title="Click to Stream 'Scars into Thunder' on Spotify" data-goatcounter-click="canvas-click-single-1-scars" data-goatcounter-title="Canvas Video Click: Single 1 Scars into Thunder">
+                    <a href="https://open.spotify.com/track/0OtrH7bAQAMrQ7OmDMam2y?si=3f9bc037cabb4ef0" target="_blank" rel="noopener noreferrer" class="canvas-phone-mockup" style="border-color: var(--accent-cyan); box-shadow: var(--glow-cyan);" title="Click to Stream 'Scars into Thunder' on Spotify" data-goatcounter-click="canvas-click-single-1-scars" data-goatcounter-title="Canvas Video Click: Single 1 Scars into Thunder">
                         <span class="canvas-spotify-pill">↗ STREAM ON SPOTIFY</span>
                         <video class="canvas-video" autoplay loop muted playsinline poster="scars_into_thunder_thumbnail.png">
                             <source src="ScarsIntoThunder.MP4" type="video/mp4">
@@ -1878,8 +1841,7 @@
                         <div style="position: absolute; bottom: 8px; left: 0; width: 100%; text-align: center; background: rgba(0,0,0,0.82); color: var(--accent-cyan); font-size: 0.62rem; font-family: 'Space Mono', monospace; font-weight: bold; padding: 5px 0;">SINGLE 1: SCARS INTO THUNDER</div>
                     </a>
 
-                    <!-- Canvas Video 2: Single 2 (I'm Not Done Yet! - Poster Fixed to album1.jpg) -->
-                    <a href="https://open.spotify.com/track/7fEgWI0mP3q0x1bcN6YpGU?si=dc17c4b184d64ff4" target="_blank" rel="noopener" class="canvas-phone-mockup" style="border-color: var(--accent-orange); box-shadow: var(--glow-orange);" title="Click to Stream 'I'm Not Done Yet!' on Spotify" data-goatcounter-click="canvas-click-single-2-not-done-yet" data-goatcounter-title="Canvas Video Click: Single 2 Im Not Done Yet">
+                    <a href="https://open.spotify.com/track/7fEgWI0mP3q0x1bcN6YpGU?si=dc17c4b184d64ff4" target="_blank" rel="noopener noreferrer" class="canvas-phone-mockup" style="border-color: var(--accent-orange); box-shadow: var(--glow-orange);" title="Click to Stream 'I'm Not Done Yet!' on Spotify" data-goatcounter-click="canvas-click-single-2-not-done-yet" data-goatcounter-title="Canvas Video Click: Single 2 Im Not Done Yet">
                         <span class="canvas-spotify-pill">↗ STREAM ON SPOTIFY</span>
                         <video class="canvas-video" autoplay loop muted playsinline poster="album1.jpg">
                             <source src="pup_stabile_im_not_done_yet_canvas.mp4" type="video/mp4">
@@ -1887,8 +1849,7 @@
                         <div style="position: absolute; bottom: 8px; left: 0; width: 100%; text-align: center; background: rgba(0,0,0,0.82); color: var(--accent-orange); font-size: 0.62rem; font-family: 'Space Mono', monospace; font-weight: bold; padding: 5px 0;">SINGLE 2: I'M NOT DONE YET!</div>
                     </a>
 
-                    <!-- Canvas Video 3: Single 3 (Black Cloud - Digital Gold Border) -->
-                    <a href="https://open.spotify.com/track/7pGreqDi9iWhasfH6oiFwu?si=66109c5d838b4ee8" target="_blank" rel="noopener" class="canvas-phone-mockup" style="border-color: var(--accent-gold); box-shadow: var(--glow-gold);" title="Click to Stream 'Black Cloud (The Filter)' on Spotify" data-goatcounter-click="canvas-click-single-3-black-cloud" data-goatcounter-title="Canvas Video Click: Single 3 Black Cloud">
+                    <a href="https://open.spotify.com/track/7pGreqDi9iWhasfH6oiFwu?si=66109c5d838b4ee8" target="_blank" rel="noopener noreferrer" class="canvas-phone-mockup" style="border-color: var(--accent-gold); box-shadow: var(--glow-gold);" title="Click to Stream 'Black Cloud (The Filter)' on Spotify" data-goatcounter-click="canvas-click-single-3-black-cloud" data-goatcounter-title="Canvas Video Click: Single 3 Black Cloud">
                         <span class="canvas-spotify-pill">↗ STREAM ON SPOTIFY</span>
                         <video class="canvas-video" autoplay loop muted playsinline poster="BlackCloudArtWorkSmaller.png">
                             <source src="BlackCloud(TheFilter).mp4" type="video/mp4">
@@ -1896,8 +1857,7 @@
                         <div style="position: absolute; bottom: 8px; left: 0; width: 100%; text-align: center; background: rgba(0,0,0,0.82); color: var(--accent-gold); font-size: 0.62rem; font-family: 'Space Mono', monospace; font-weight: bold; padding: 5px 0;">SINGLE 3: BLACK CLOUD</div>
                     </a>
 
-                    <!-- Canvas Video 4: Single 4 (Relapse - Cyber Pink Border) -->
-                    <a href="https://open.spotify.com/track/5il2zy8aAS8kkAYI5gGvic?si=d704fe5a11f34e96" target="_blank" rel="noopener" class="canvas-phone-mockup" style="border-color: var(--accent-pink); box-shadow: var(--glow-pink);" title="Click to Stream 'Relapse (The Rage-Baited Mind)' on Spotify" data-goatcounter-click="canvas-click-single-4-relapse" data-goatcounter-title="Canvas Video Click: Single 4 Relapse">
+                    <a href="https://open.spotify.com/track/5il2zy8aAS8kkAYI5gGvic?si=d704fe5a11f34e96" target="_blank" rel="noopener noreferrer" class="canvas-phone-mockup" style="border-color: var(--accent-pink); box-shadow: var(--glow-pink);" title="Click to Stream 'Relapse (The Rage-Baited Mind)' on Spotify" data-goatcounter-click="canvas-click-single-4-relapse" data-goatcounter-title="Canvas Video Click: Single 4 Relapse">
                         <span class="canvas-spotify-pill">↗ STREAM ON SPOTIFY</span>
                         <video class="canvas-video" autoplay loop muted playsinline poster="album1.jpg">
                             <source src="Relapse.mp4" type="video/mp4">
@@ -1908,23 +1868,21 @@
 
                 <!-- Side-by-Side YouTube Video & SYSTEM CRASH Full Album Playlist Grid -->
                 <div class="youtube-embeds-grid">
-                    <!-- YouTube Video 1: Scars into Thunder Lyric Video -->
                     <div class="youtube-embed-card">
                         <div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 6px;">
-                            <iframe src="https://www.youtube.com/embed/FA9e_rxffCo" title="pup.STABILE - Scars into Thunder (Official Lyric Video)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+                            <iframe src="https://www.youtube.com/embed/FA9e_rxffCo" title="pup.STABILE - Scars into Thunder (Official Lyric Video)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
                         </div>
                         <div style="display: flex; justify-content: center; gap: 16px; margin-top: 16px;">
-                            <a href="https://youtu.be/FA9e_rxffCo" class="btn btn-secondary" style="padding: 10px 20px; font-size: 0.8rem;" target="_blank" rel="noopener" data-goatcounter-click="youtube-lyric-video-btn" data-goatcounter-title="Watch Official Lyric Video on YouTube">Watch Lyric Video on YouTube</a>
+                            <a href="https://youtu.be/FA9e_rxffCo" class="btn btn-secondary" style="padding: 10px 20px; font-size: 0.8rem;" target="_blank" rel="noopener noreferrer" data-goatcounter-click="youtube-lyric-video-btn" data-goatcounter-title="Watch Official Lyric Video on YouTube">Watch Lyric Video on YouTube</a>
                         </div>
                     </div>
 
-                    <!-- YouTube Video 2: SYSTEM CRASH Full 12-Track Album Playlist Stream -->
                     <div class="youtube-embed-card album-stream">
                         <div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 6px;">
-                            <iframe src="https://www.youtube.com/embed/videoseries?list=OLAK5uy_nGHFWBbbNxZcpGYDl3uUBS3fkSkEgtsi8" title="pup.STABILE - SYSTEM CRASH, Pt. 1 (Full Album Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+                            <iframe src="https://www.youtube.com/embed/videoseries?list=OLAK5uy_nGHFWBbbNxZcpGYDl3uUBS3fkSkEgtsi8" title="pup.STABILE - SYSTEM CRASH, Pt. 1 (Full Album Playlist)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
                         </div>
                         <div style="display: flex; justify-content: center; gap: 16px; margin-top: 16px;">
-                            <a href="https://youtube.com/playlist?list=OLAK5uy_nGHFWBbbNxZcpGYDl3uUBS3fkSkEgtsi8" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.8rem;" target="_blank" rel="noopener" data-goatcounter-click="youtube-album-playlist-btn" data-goatcounter-title="Stream SYSTEM CRASH Full Playlist on YouTube">Stream Full Album Playlist on YouTube</a>
+                            <a href="https://youtube.com/playlist?list=OLAK5uy_nGHFWBbbNxZcpGYDl3uUBS3fkSkEgtsi8" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.8rem;" target="_blank" rel="noopener noreferrer" data-goatcounter-click="youtube-album-playlist-btn" data-goatcounter-title="Stream SYSTEM CRASH Full Playlist on YouTube">Stream Full Album Playlist on YouTube</a>
                         </div>
                     </div>
                 </div>
@@ -1932,17 +1890,16 @@
         </div>
     </section>
 
-    <!-- BIOGRAPHY RELOCATION TIMELINE WITH GLASSY HOVER CARDS -->
+    <!-- BIOGRAPHY RELOCATION TIMELINE -->
     <section id="biography">
         <div class="container">
-            <center>
+            <div class="section-header-center">
                 <h2 class="section-title">The <span>Relocation</span> Path</h2>
                 <p class="section-desc">The geographic trajectory of Jeremy David Stabile, mapping physical movement, traumatic system crashes, and sovereign recovery in Estonia.</p>
-            </center>
+            </div>
 
             <div class="glass-card timeline-card">
                 <div class="timeline">
-                    <!-- City 1 -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-box">
@@ -1954,7 +1911,6 @@
                         </div>
                     </div>
 
-                    <!-- City 2 -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-box">
@@ -1966,7 +1922,6 @@
                         </div>
                     </div>
 
-                    <!-- City 3 -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-box">
@@ -1978,7 +1933,6 @@
                         </div>
                     </div>
 
-                    <!-- City 4 -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-box">
@@ -1990,7 +1944,6 @@
                         </div>
                     </div>
 
-                    <!-- City 5 -->
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-box">
@@ -2009,10 +1962,10 @@
     <!-- SOUND PROTOCOL CARDS 1-3 -->
     <section id="protocol">
         <div class="container">
-            <center>
+            <div class="section-header-center">
                 <h2 class="section-title">The <span>Sound</span> Protocol</h2>
                 <p class="section-desc">Architectural Cyber-Trance: a sonic philosophy built on heavy underground club architecture and unapologetic human stories.</p>
-            </center>
+            </div>
 
             <div class="protocol-grid">
                 <div class="glass-card protocol-card p-cyan">
@@ -2034,9 +1987,9 @@
                 </div>
             </div>
 
-            <!-- ALL 20 ARTIST INSPIRATIONS TAG CLOUD WITH DYNAMIC RANDOM NEON HOVER -->
+            <!-- ALL 20 ARTIST INSPIRATIONS TAG CLOUD -->
             <div class="glass-card inspiration-card">
-                <center><h4 class="font-tech" style="font-size: 1.25rem; color: #fff; text-transform: uppercase; letter-spacing: 1px;">20 Verified Inspirations</h4></center>
+                <div class="section-header-center"><h4 class="font-tech" style="font-size: 1.25rem; color: #fff; text-transform: uppercase; letter-spacing: 1px;">20 Verified Inspirations</h4></div>
                 <div class="tag-cloud" id="tagCloud">
                     <span class="tag">Armin van Buuren</span>
                     <span class="tag">Evanescence</span>
@@ -2094,12 +2047,12 @@
                     </div>
                 </div>
 
-                <!-- FAN CLUB SUBSCRIPTION FORM (PRE-FILLED EMAIL DISPATCH TO CONTACT@PUPSTABILE.COM) -->
+                <!-- FAN CLUB SUBSCRIPTION FORM -->
                 <div class="glass-card" style="padding: 24px; border: 1px solid var(--accent-gold); box-shadow: var(--glow-gold);">
                     <div style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px; color: var(--accent-gold); font-weight: bold; margin-bottom: 6px;">Join the Sub-System // Fan Club</div>
                     <div style="font-size: 0.9rem; color: var(--text-main); margin-bottom: 12px;">Subscribe for exclusive pre-release stems, secret Tallinn studio logs, and VIP LP access.</div>
                     <form onsubmit="handleFanClubSignup(event)" style="display: flex; gap: 10px;">
-                        <input type="email" id="fanEmailInput" placeholder="enter_your_email@domain.com" required style="flex-grow: 1; padding: 10px 14px; background: rgba(5,7,12,0.85); border: 1px solid var(--border-color); border-radius: 4px; color: #fff; font-family: 'Space Mono', monospace; font-size: 0.85rem;">
+                        <input type="email" id="fanEmailInput" aria-label="Email address for Fan Club signup" placeholder="enter_your_email@domain.com" required style="flex-grow: 1; padding: 10px 14px; background: rgba(5,7,12,0.85); border: 1px solid var(--border-color); border-radius: 4px; color: #fff; font-family: 'Space Mono', monospace; font-size: 0.85rem;">
                         <button type="submit" class="btn btn-primary" style="padding: 10px 18px; font-size: 0.8rem; background-color: var(--accent-gold); border-color: var(--accent-gold); color: #000; font-weight: bold;">Subscribe</button>
                     </form>
                 </div>
@@ -2108,12 +2061,12 @@
     </section>
 
     <!-- INTERACTIVE A&R / CURATOR ONE-SHEET MODAL -->
-    <div id="epkModal" class="epk-modal-overlay" onclick="if(event.target === this) closeEpkModal();">
+    <div id="epkModal" class="epk-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="epkModalTitle" onclick="if(event.target === this) closeEpkModal();">
         <div class="epk-modal-box">
             <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(157, 78, 221, 0.35); padding-bottom: 14px; margin-bottom: 16px;">
                 <div>
                     <span class="mono" style="font-size: 0.72rem; color: var(--accent-purple); letter-spacing: 2px; text-transform: uppercase; font-weight: bold;">// CLASSIFIED A&amp;R &amp; CURATOR DOSSIER</span>
-                    <h3 style="font-size: 1.6rem; color: #fff; text-transform: uppercase; margin-top: 2px;">pup<span style="color: var(--accent-cyan);">.STABILE</span> — Technical One-Sheet</h3>
+                    <h3 id="epkModalTitle" style="font-size: 1.6rem; color: #fff; text-transform: uppercase; margin-top: 2px;">pup<span style="color: var(--accent-cyan);">.STABILE</span> — Technical One-Sheet</h3>
                 </div>
                 <button type="button" class="epk-modal-close" onclick="closeEpkModal()">[ESC // CLOSE]</button>
             </div>
@@ -2144,11 +2097,11 @@
             <div style="background: rgba(255, 85, 0, 0.07); border: 1px dashed var(--accent-orange); border-radius: 8px; padding: 14px; margin-bottom: 18px;">
                 <div class="mono" style="font-size: 0.72rem; color: var(--accent-orange); font-weight: bold; letter-spacing: 1.5px; margin-bottom: 8px;">// PRIORITY ERA 2 RELEASES &amp; ACTIVE CATALOG</div>
                 <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-                    <a href="https://release.landr.com/059442161541" target="_blank" rel="noopener" class="btn-dsp orange">⚡ Era 2 Single 1: "Faux RESPECT" [OUT NOW]</a>
-                    <a href="https://release.landr.com/059442241625" target="_blank" rel="noopener" class="btn-dsp gold">✨ Era 2 Single 2: "Euphorically Bound" [PRE-SAVE DEC 13]</a>
-                    <a href="https://release.landr.com/991061592439" target="_blank" rel="noopener" class="btn-dsp" style="border-color: var(--accent-cyan); color: var(--accent-cyan);">💿 Album 1: SYSTEM CRASH, Pt. 1</a>
-                    <a href="https://open.spotify.com/track/0OtrH7bAQAMrQ7OmDMam2y?si=3f9bc037cabb4ef0" target="_blank" rel="noopener" class="btn-dsp sp">Scars into Thunder</a>
-                    <a href="https://open.spotify.com/track/7fEgWI0mP3q0x1bcN6YpGU?si=dc17c4b184d64ff4" target="_blank" rel="noopener" class="btn-dsp sp">I'm Not Done Yet!</a>
+                    <a href="https://release.landr.com/059442161541" target="_blank" rel="noopener noreferrer" class="btn-dsp orange">⚡ Era 2 Single 1: "Faux RESPECT" [OUT NOW]</a>
+                    <a href="https://release.landr.com/059442520102" target="_blank" rel="noopener noreferrer" class="btn-dsp gold">✨ Era 2 Single 2: "Euphorically Bound" [OUT NOW]</a>
+                    <a href="https://release.landr.com/991061592439" target="_blank" rel="noopener noreferrer" class="btn-dsp" style="border-color: var(--accent-cyan); color: var(--accent-cyan);">💿 Album 1: SYSTEM CRASH, Pt. 1</a>
+                    <a href="https://open.spotify.com/track/0OtrH7bAQAMrQ7OmDMam2y?si=3f9bc037cabb4ef0" target="_blank" rel="noopener noreferrer" class="btn-dsp sp">Scars into Thunder</a>
+                    <a href="https://open.spotify.com/track/7fEgWI0mP3q0x1bcN6YpGU?si=dc17c4b184d64ff4" target="_blank" rel="noopener noreferrer" class="btn-dsp sp">I'm Not Done Yet!</a>
                 </div>
             </div>
 
@@ -2156,7 +2109,10 @@
                 <div class="mono" style="font-size: 0.78rem; color: var(--text-muted);">
                     Stems, extended club mixes, WAV masters &amp; high-res press photos available immediately.
                 </div>
-                <a href="mailto:contact@pupstabile.com?subject=EPK%20%26%20Press%20Materials%20Request%20%2F%2F%20pup.STABILE&body=Hello%20pup.STABILE%20Team%2C%0A%0AI%20would%20like%20to%20request%20access%20to%20the%20official%20pup.STABILE%20Electronic%20Press%20Kit%20(EPK)%20and%20media%20materials%20(high-res%20photos%2C%20logos%2C%20WAV%20masters%2C%20and%20release%20assets).%0A%0AName%20%2F%20Label%20%2F%20Outlet%3A%20%0APurpose%20of%20Request%3A%20%0A%0AThank%20you!" class="btn btn-primary" style="padding: 10px 18px; font-size: 0.8rem; background-color: var(--accent-purple); border-color: var(--accent-purple);" data-goatcounter-click="modal-request-epk-email" data-goatcounter-title="Modal: Requested Full EPK via Email">✉ Request Full EPK Assets via Email</a>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <button type="button" class="copy-btn" style="padding: 10px 14px;" onclick="copyPitchBio(this)" data-goatcounter-click="modal-copy-pitch-bio" data-goatcounter-title="Modal: Copied Curator Pitch Bio">📋 Copy Pitch Bio</button>
+                    <a href="mailto:contact@pupstabile.com?subject=EPK%20%26%20Press%20Materials%20Request%20%2F%2F%20pup.STABILE&body=Hello%20pup.STABILE%20Team%2C%0A%0AI%20would%20like%20to%20request%20access%20to%20the%20official%20pup.STABILE%20Electronic%20Press%20Kit%20(EPK)%20and%20media%20materials%20(high-res%20photos%2C%20logos%2C%20WAV%20masters%2C%20and%20release%20assets).%0A%0AName%20%2F%20Label%20%2F%20Outlet%3A%20%0APurpose%20of%20Request%3A%20%0A%0AThank%20you!" class="btn btn-primary" style="padding: 10px 18px; font-size: 0.8rem; background-color: var(--accent-purple); border-color: var(--accent-purple);" data-goatcounter-click="modal-request-epk-email" data-goatcounter-title="Modal: Requested Full EPK via Email">✉ Request Full EPK Assets via Email</a>
+                </div>
             </div>
         </div>
     </div>
@@ -2165,18 +2121,18 @@
     <footer>
         <div class="container">
             <div class="footer-links">
-                <a href="https://open.spotify.com/artist/2vALW0nYzAkezZBVPSb4RP" target="_blank" rel="noopener" style="color: var(--accent-orange);" data-goatcounter-click="footer-spotify" data-goatcounter-title="Footer Spotify Link">Spotify</a>
-                <a href="https://music.apple.com/us/artist/pup-stabile/6807095499" target="_blank" rel="noopener" style="color: var(--accent-cyan);" data-goatcounter-click="footer-apple-music" data-goatcounter-title="Footer Apple Music Link">Apple Music</a>
-                <a href="https://music.amazon.com/artists/B0HH9Z8QLZ" target="_blank" rel="noopener" style="color: #00a8e1;" data-goatcounter-click="footer-amazon-music" data-goatcounter-title="Footer Amazon Music Link">Amazon Music</a>
-                <a href="https://www.youtube.com/@pup.STABILE" target="_blank" rel="noopener" style="color: var(--accent-purple);" data-goatcounter-click="footer-youtube" data-goatcounter-title="Footer YouTube Link">YouTube</a>
-                <a href="https://www.tiktok.com/@pup.stabile" target="_blank" rel="noopener" style="color: #00f2fe;" data-goatcounter-click="footer-tiktok" data-goatcounter-title="Footer TikTok Link">TikTok</a>
-                <a href="https://soundcloud.com/pupstabile" target="_blank" rel="noopener" style="color: #ff5500;" data-goatcounter-click="footer-soundcloud" data-goatcounter-title="Footer SoundCloud Link">SoundCloud</a>
-                <a href="https://www.mixcloud.com/pupSTABILE" target="_blank" rel="noopener" style="color: #5000ff;" data-goatcounter-click="footer-mixcloud" data-goatcounter-title="Footer Mixcloud Link">Mixcloud</a>
-                <a href="https://instagram.com/pup.stabile" target="_blank" rel="noopener" style="color: #e1306c;" data-goatcounter-click="footer-instagram" data-goatcounter-title="Footer Instagram Link">Instagram</a>
-                <a href="https://www.facebook.com/profile.php?id=61594507853019" target="_blank" rel="noopener" style="color: #1877f2;" data-goatcounter-click="footer-facebook" data-goatcounter-title="Footer Facebook Link">Facebook</a>
+                <a href="https://open.spotify.com/artist/2vALW0nYzAkezZBVPSb4RP" target="_blank" rel="noopener noreferrer" style="color: var(--accent-orange);" data-goatcounter-click="footer-spotify" data-goatcounter-title="Footer Spotify Link">Spotify</a>
+                <a href="https://music.apple.com/us/artist/pup-stabile/6807095499" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan);" data-goatcounter-click="footer-apple-music" data-goatcounter-title="Footer Apple Music Link">Apple Music</a>
+                <a href="https://music.amazon.com/artists/B0HH9Z8QLZ" target="_blank" rel="noopener noreferrer" style="color: #00a8e1;" data-goatcounter-click="footer-amazon-music" data-goatcounter-title="Footer Amazon Music Link">Amazon Music</a>
+                <a href="https://www.youtube.com/@pup.STABILE" target="_blank" rel="noopener noreferrer" style="color: var(--accent-purple);" data-goatcounter-click="footer-youtube" data-goatcounter-title="Footer YouTube Link">YouTube</a>
+                <a href="https://www.tiktok.com/@pup.stabile" target="_blank" rel="noopener noreferrer" style="color: #00f2fe;" data-goatcounter-click="footer-tiktok" data-goatcounter-title="Footer TikTok Link">TikTok</a>
+                <a href="https://soundcloud.com/pupstabile" target="_blank" rel="noopener noreferrer" style="color: #ff5500;" data-goatcounter-click="footer-soundcloud" data-goatcounter-title="Footer SoundCloud Link">SoundCloud</a>
+                <a href="https://www.mixcloud.com/pupSTABILE" target="_blank" rel="noopener noreferrer" style="color: #5000ff;" data-goatcounter-click="footer-mixcloud" data-goatcounter-title="Footer Mixcloud Link">Mixcloud</a>
+                <a href="https://instagram.com/pup.stabile" target="_blank" rel="noopener noreferrer" style="color: #e1306c;" data-goatcounter-click="footer-instagram" data-goatcounter-title="Footer Instagram Link">Instagram</a>
+                <a href="https://www.facebook.com/profile.php?id=61594507853019" target="_blank" rel="noopener noreferrer" style="color: #1877f2;" data-goatcounter-click="footer-facebook" data-goatcounter-title="Footer Facebook Link">Facebook</a>
             </div>
             <div style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase;">
-                A <span>pup.STABILE</span> Production &bull; Managed by pup.STABILE &bull; Tallinn, Estonia &bull; 2026
+                A <span>pup.STABILE</span> Production &bull; Managed by pup.STABILE &bull; Tallinn, Estonia &bull; <span id="copyrightYear">2026</span>
             </div>
             <div style="font-family: 'Space Mono', monospace; font-size: 0.75rem; opacity: 0.5; margin-top: 6px;">
                 CLASSIFIED &bull; NO ACCESS &bull; RATED MEGA WOOF &bull; 01110111 01101111 01101111 01100110
@@ -2184,11 +2140,45 @@
         </div>
     </footer>
 
-    <!-- JAVASCRIPT: MOBILE NAV, RAINBOW MATRIX DIGITAL RAIN, HOVER LISTENERS, MODAL, & GOATCOUNTER EVENT HELPER -->
+    <!-- CYBER TOAST & FLOATING BACK-TO-TOP BUTTON -->
+    <div id="cyberToast" class="cyber-toast" role="status" aria-live="polite"></div>
+    <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">[▲ TOP]</button>
+
+    <!-- JAVASCRIPT -->
     <script>
-        // 0. MOBILE NAVIGATION TOGGLE, EMAIL COPY, GOATCOUNTER HELPER, EPK MODAL, & FAN CLUB DISPATCHER
+        // 0. MOBILE NAVIGATION, CLIPBOARD/TOAST, SHARE, EPK MODAL, & GOATCOUNTER HELPERS
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
         const mainNav = document.getElementById('mainNav');
+        let toastTimer = null;
+
+        function showCyberToast(message) {
+            const toast = document.getElementById('cyberToast');
+            if (!toast) return;
+            toast.innerText = message;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
+        }
+
+        function copyTextSafely(text, onDone) {
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(text).then(onDone).catch(() => fallbackCopy(text, onDone));
+            } else {
+                fallbackCopy(text, onDone);
+            }
+        }
+
+        function fallbackCopy(text, onDone) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(ta);
+            if (onDone) onDone();
+        }
 
         function closeMobileMenu() {
             if (mainNav) mainNav.classList.remove('mobile-open');
@@ -2207,10 +2197,43 @@
         }
 
         function copyContactEmail(btn) {
-            navigator.clipboard.writeText('contact@pupstabile.com');
-            const originalText = btn.innerText;
-            btn.innerText = 'Copied!';
-            setTimeout(() => { btn.innerText = originalText; }, 2000);
+            copyTextSafely('contact@pupstabile.com', () => {
+                const originalText = btn.innerText;
+                btn.innerText = 'Copied!';
+                showCyberToast('// COPIED: contact@pupstabile.com');
+                setTimeout(() => { btn.innerText = originalText; }, 2000);
+            });
+        }
+
+        function copyPitchBio(btn) {
+            const bio = 'pup.STABILE (Jeremy David Stabile) is an American-born, Tallinn, Estonia-based electronic music producer and vocalist crafting Architectural Cyber-Trance—driving 126-132 BPM progressive house and uplifting vocal trance anchored by a rare E2-C#4 bass-baritone chest register. Following his debut album SYSTEM CRASH, Pt. 1, his Era 2 singles "Faux RESPECT (Turn the Lites Down Cut)" and "Euphorically Bound" are streaming worldwide, leading into "Least Privileged Heart" (Jan 8, 2027) and album SYSTEM RESTORE (Q1 2027). Official portal: https://pupstabile.com';
+            copyTextSafely(bio, () => {
+                const originalText = btn.innerText;
+                btn.innerText = '✓ Bio Copied!';
+                showCyberToast('// CURATOR PITCH BIO COPIED TO CLIPBOARD');
+                setTimeout(() => { btn.innerText = originalText; }, 2200);
+            });
+        }
+
+        function shareRelease(title, url) {
+            if (navigator.share) {
+                navigator.share({
+                    title: `pup.STABILE — ${title}`,
+                    text: `Stream "${title}" by pup.STABILE — 130 BPM Architectural Cyber-Trance.`,
+                    url: url
+                }).catch(() => {});
+            } else {
+                copyTextSafely(url, () => {
+                    showCyberToast(`// LINK COPIED: ${title.toUpperCase()}`);
+                });
+            }
+        }
+
+        function focusFanSignup() {
+            setTimeout(() => {
+                const input = document.getElementById('fanEmailInput');
+                if (input) input.focus();
+            }, 450);
         }
 
         function trackAndOpen(url, eventCode, eventTitle) {
@@ -2225,20 +2248,34 @@
             } catch (e) {
                 console.error('GoatCounter tracking error:', e);
             }
-            window.open(url, '_blank', 'noopener');
+            window.open(url, '_blank', 'noopener,noreferrer');
         }
+
+        let lastFocusedBeforeModal = null;
 
         function openEpkModal(event) {
             if (event) event.preventDefault();
             const modal = document.getElementById('epkModal');
-            if (modal) modal.classList.add('active');
+            if (modal) {
+                lastFocusedBeforeModal = document.activeElement;
+                modal.classList.add('active');
+                document.body.classList.add('modal-open');
+                const closeBtn = modal.querySelector('.epk-modal-close');
+                if (closeBtn) closeBtn.focus();
+            }
         }
 
         function closeEpkModal() {
             const modal = document.getElementById('epkModal');
-            if (modal) modal.classList.remove('active');
+            if (modal) {
+                modal.classList.remove('active');
+                document.body.classList.remove('modal-open');
+            }
             if (window.location.hash === '#epk-modal') {
-                history.replaceState(null, null, ' ');
+                history.replaceState(null, '', window.location.pathname + window.location.search);
+            }
+            if (lastFocusedBeforeModal && typeof lastFocusedBeforeModal.focus === 'function') {
+                lastFocusedBeforeModal.focus();
             }
         }
 
@@ -2252,6 +2289,11 @@
         window.addEventListener('DOMContentLoaded', function() {
             if (window.location.hash === '#epk-modal') {
                 openEpkModal();
+            }
+            const yearEl = document.getElementById('copyrightYear');
+            if (yearEl) {
+                const currentYear = new Date().getFullYear();
+                yearEl.innerText = currentYear >= 2026 ? String(currentYear) : '2026';
             }
         });
 
@@ -2276,56 +2318,82 @@
             const subject = encodeURIComponent('Sub-System Fan Club Signup // pup.STABILE');
             const body = encodeURIComponent(
                 'Hello pup.STABILE Team,\n\n' +
-                'Please add my email address to the official pup.STABILE Sub-System Fan Club for exclusive pre-release stems, Tallinn studio logs, and VIP LP updates.\n\n' +
+                'Please add my email address to the official pup.STABILE Sub-System Fan Club for exclusive pre-release stems, Tallinn studio logs, and VIP LP updates (including Least Privileged Heart on Jan 8, 2027).\n\n' +
                 'Subscriber Email: ' + subscriberEmail + '\n\n' +
                 'Thank you!'
             );
+            showCyberToast('// OPENING EMAIL DISPATCH...');
             window.location.href = `mailto:contact@pupstabile.com?subject=${subject}&body=${body}`;
             if (emailInput) emailInput.value = '';
         }
 
-        // 1. RAINBOW MATRIX DIGITAL RAIN CANVAS SCRIPT
+        // 1. RAINBOW MATRIX DIGITAL RAIN (RESIZE-SAFE, TAB-PAUSE & REDUCED-MOTION AWARE)
         const canvas = document.getElementById('matrix');
-        const ctx = canvas.getContext('2d');
+        const ctx = canvas ? canvas.getContext('2d') : null;
+        const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const chars = '01';
+        const fontSize = 16;
+        let columns = 0;
+        let drops = [];
+        let hueOffset = 0;
+        let lastFrameTime = 0;
+        let matrixAnimId = null;
 
-        function resizeCanvas() {
+        function initMatrixColumns() {
+            if (!canvas) return;
             canvas.width = window.innerWidth;
             canvas.height = window.innerHeight;
-        }
-        resizeCanvas();
-        window.addEventListener('resize', resizeCanvas);
-
-        const chars = "01";
-        const charArray = chars.split("");
-        const fontSize = 16;
-        let columns = Math.floor(canvas.width / fontSize);
-        let drops = [];
-        for (let i = 0; i < columns; i++) {
-            drops[i] = Math.random() * -100;
-        }
-
-        let hueOffset = 0;
-
-        function drawMatrix() {
-            ctx.fillStyle = 'rgba(5, 7, 12, 0.08)';
-            ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-            hueOffset = (hueOffset + 0.5) % 360;
-
-            for (let i = 0; i < drops.length; i++) {
-                const text = charArray[Math.floor(Math.random() * charArray.length)];
-                const colHue = (hueOffset + (i * 3)) % 360;
-                ctx.fillStyle = `hsl(${colHue}, 100%, 65%)`;
-                ctx.font = fontSize + 'px monospace';
-                ctx.fillText(text, i * fontSize, drops[i] * fontSize);
-
-                if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
-                    drops[i] = 0;
+            const newCols = Math.ceil(canvas.width / fontSize);
+            if (newCols > drops.length) {
+                for (let i = drops.length; i < newCols; i++) {
+                    drops[i] = Math.random() * -80;
                 }
-                drops[i]++;
+            } else {
+                drops.length = newCols;
             }
+            columns = newCols;
         }
-        setInterval(drawMatrix, 35);
+
+        if (canvas && ctx && !prefersReducedMotion) {
+            initMatrixColumns();
+            window.addEventListener('resize', initMatrixColumns);
+
+            function drawMatrix(timestamp) {
+                if (document.hidden) {
+                    matrixAnimId = null;
+                    return;
+                }
+                if (timestamp - lastFrameTime >= 35) {
+                    lastFrameTime = timestamp;
+                    ctx.fillStyle = 'rgba(5, 7, 12, 0.08)';
+                    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                    hueOffset = (hueOffset + 0.5) % 360;
+                    ctx.font = fontSize + 'px monospace';
+
+                    for (let i = 0; i < columns; i++) {
+                        const text = chars[Math.floor(Math.random() * chars.length)];
+                        const colHue = (hueOffset + (i * 3)) % 360;
+                        ctx.fillStyle = `hsl(${colHue}, 100%, 65%)`;
+                        ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+                        if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+                            drops[i] = 0;
+                        }
+                        drops[i]++;
+                    }
+                }
+                matrixAnimId = requestAnimationFrame(drawMatrix);
+            }
+
+            matrixAnimId = requestAnimationFrame(drawMatrix);
+            document.addEventListener('visibilitychange', () => {
+                if (!document.hidden && !matrixAnimId) {
+                    lastFrameTime = 0;
+                    matrixAnimId = requestAnimationFrame(drawMatrix);
+                }
+            });
+        }
 
         // 2. DYNAMIC RANDOM NEON HOVER LISTENER FOR ALL 20 ARTIST TAGS
         const neonColors = [
@@ -2356,7 +2424,7 @@
             });
         });
 
-        // 3. ROBUST REAL-TIME COUNTDOWN CLOCKS FOR ERA 2 RELEASES
+        // 3. REAL-TIME COUNTDOWN CLOCK FOR LEAST PRIVILEGED HEART (JAN 8, 2027)
         function updateTimerElement(elementId, targetIsoString, liveText) {
             const el = document.getElementById(elementId);
             if (!el) return;
@@ -2381,15 +2449,79 @@
         }
 
         function updateCountdowns() {
-            updateTimerElement('euphoricallyTimer', '2026-12-13T00:00:00Z', 'LIVE NOW ⚡');
-            updateTimerElement('single3Era2Timer', '2027-01-01T00:00:00Z', 'LIVE NOW ⚡');
+            updateTimerElement('single3Era2Timer', '2027-01-08T00:00:00Z', 'LIVE NOW ⚡');
         }
         setInterval(updateCountdowns, 1000);
         updateCountdowns();
+
+        // 4. SCROLL PROGRESS BAR, BACK-TO-TOP BUTTON & ACTIVE NAV SCROLL-SPY
+        const scrollProgressBar = document.getElementById('scrollProgressBar');
+        const backToTopBtn = document.getElementById('backToTopBtn');
+        const navLinks = document.querySelectorAll('#mainNav a[href^="#"]');
+        const trackedSections = Array.from(document.querySelectorAll('section[id]'));
+
+        function handleScrollUI() {
+            const scrollTop = window.scrollY || document.documentElement.scrollTop;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            if (scrollProgressBar && docHeight > 0) {
+                scrollProgressBar.style.width = `${Math.min(100, (scrollTop / docHeight) * 100)}%`;
+            }
+            if (backToTopBtn) {
+                backToTopBtn.classList.toggle('visible', scrollTop > 550);
+            }
+        }
+        window.addEventListener('scroll', handleScrollUI, { passive: true });
+        handleScrollUI();
+
+        if ('IntersectionObserver' in window) {
+            const sectionObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const id = entry.target.getAttribute('id');
+                        navLinks.forEach(link => {
+                            if (link.getAttribute('href') === `#${id}`) {
+                                link.classList.add('active');
+                            } else if (link.getAttribute('href') !== '#epk-modal') {
+                                link.classList.remove('active');
+                            }
+                        });
+                    }
+                });
+            }, { rootMargin: '-35% 0px -55% 0px' });
+            trackedSections.forEach(sec => sectionObserver.observe(sec));
+
+            const videoObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    const video = entry.target;
+                    if (entry.isIntersecting) {
+                        video.play().catch(() => {});
+                    } else {
+                        video.pause();
+                    }
+                });
+            }, { threshold: 0.15 });
+            document.querySelectorAll('.canvas-video').forEach(v => videoObserver.observe(v));
+
+            if (!prefersReducedMotion) {
+                const revealTargets = document.querySelectorAll('.album-card, .protocol-card, .timeline-box, .youtube-embed-card');
+                const revealObserver = new IntersectionObserver((entries, obs) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('revealed');
+                            obs.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.1 });
+                revealTargets.forEach(el => {
+                    el.classList.add('reveal-on-scroll');
+                    revealObserver.observe(el);
+                });
+            }
+        }
     </script>
 
     <!-- GOATCOUNTER ANALYTICS TELEMETRY -->
     <script data-goatcounter="https://pupstabile.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+        async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
