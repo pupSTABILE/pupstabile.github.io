@@ -84,7 +84,7 @@
           "@type": "MusicAlbum",
           "name": "SYSTEM CRASH",
           "albumProductionType": "https://schema.org/StudioAlbum",
-          "datePublished": "2026-10-31",
+          "datePublished": "2026-10-30",
           "image": "https://pupstabile.com/album1.jpg",
           "url": "https://release.landr.com/991061592439"
         },
@@ -92,7 +92,7 @@
           "@type": "MusicAlbum",
           "name": "SYSTEM RESTORE",
           "albumProductionType": "https://schema.org/StudioAlbum",
-          "datePublished": "2027-01",
+          "datePublished": "2027-Q1",
           "image": "https://pupstabile.com/album2.jpg",
           "url": "https://pupstabile.com/#albums"
         }
@@ -101,37 +101,46 @@
         {
           "@type": "MusicRecording",
           "name": "Faux RESPECT (Turn the Lites Down Cut)",
+          "isrcCode": "CBF8B2601527",
+          "datePublished": "2026-11-23",
           "url": "https://release.landr.com/059442161541"
         },
         {
           "@type": "MusicRecording",
           "name": "Euphorically Bound",
+          "isrcCode": "CBF8B2663207",
+          "datePublished": "2026-12-14",
           "url": "https://release.landr.com/059442520102"
         },
         {
           "@type": "MusicRecording",
           "name": "Least Privileged Heart (No Longer My Address)",
+          "isrcCode": "CBF8B2651942",
           "datePublished": "2027-01-08",
-          "url": "https://pupstabile.com/#albums"
+          "url": "https://release.landr.com/059442449731"
         },
         {
           "@type": "MusicRecording",
           "name": "Scars into Thunder",
+          "isrcCode": "CAGOO2698921",
           "url": "https://open.spotify.com/track/0OtrH7bAQAMrQ7OmDMam2y"
         },
         {
           "@type": "MusicRecording",
           "name": "I'm Not Done Yet!",
+          "isrcCode": "CALVP2625721",
           "url": "https://open.spotify.com/track/7fEgWI0mP3q0x1bcN6YpGU"
         },
         {
           "@type": "MusicRecording",
           "name": "Black Cloud (The Filter)",
+          "isrcCode": "CALVP2642945",
           "url": "https://open.spotify.com/track/7pGreqDi9iWhasfH6oiFwu"
         },
         {
           "@type": "MusicRecording",
           "name": "Relapse (The Rage-Baited Mind)",
+          "isrcCode": "CALVP2665092",
           "url": "https://open.spotify.com/track/5il2zy8aAS8kkAYI5gGvic"
         }
       ]
@@ -1027,6 +1036,14 @@
             justify-content: center;
             justify-items: center;
         }
+        .canvas-grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 250px));
+            gap: 24px;
+            width: 100%;
+            justify-content: center;
+            justify-items: center;
+        }
         .canvas-grid-4 {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
@@ -1330,6 +1347,7 @@
             .timeline-item:nth-child(even) { left: 0; padding-left: 45px; }
             .timeline-dot { left: 12px !important; right: auto !important; }
             .canvas-grid-2 { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+            .canvas-grid-3 { grid-template-columns: repeat(2, 1fr); gap: 14px; }
             .canvas-grid-4 { grid-template-columns: repeat(2, 1fr); gap: 14px; }
             .canvas-phone-mockup { max-width: 175px; }
             .epk-spec-grid { grid-template-columns: 1fr; }
@@ -1567,11 +1585,12 @@
 
                         <div class="launchpad-card upcoming-release">
                             <div class="card-header">
-                                <span class="card-badge badge-pink mono">ERA 2 // SINGLE 3 • DROPS JAN 8, 2027</span>
+                                <span class="card-badge badge-pink mono">ERA 2 // SINGLE 3 • PRE-SAVE • JAN 8, 2027</span>
                                 <span class="card-song-title">Least Privileged Heart (No Longer My Address)</span>
                             </div>
                             <div class="card-btn-group">
-                                <a href="#connect" onclick="focusFanSignup()" class="btn-dsp pink" data-goatcounter-click="hero-launchpad-lph-notify" data-goatcounter-title="Hero Launchpad: Least Privileged Heart Notify">🔔 Notify Me</a>
+                                <a href="https://release.landr.com/059442449731" target="_blank" rel="noopener noreferrer" class="btn-dsp pink" data-goatcounter-click="hero-launchpad-lph-presave" data-goatcounter-title="Hero Launchpad: Least Privileged Heart Pre-Save">💜 Pre-Save Now</a>
+                                <button type="button" class="btn-dsp share-btn" onclick="shareRelease('Least Privileged Heart (No Longer My Address)', 'https://release.landr.com/059442449731')" title="Share Least Privileged Heart" aria-label="Share Least Privileged Heart pre-save link" data-goatcounter-click="hero-share-lph" data-goatcounter-title="Shared Least Privileged Heart Link">↗ Share</button>
                             </div>
                         </div>
                     </div>
@@ -1618,7 +1637,7 @@
                         <div class="clock-widget w-orange">
                             <div class="clock-info">
                                 <span class="clock-label">ERA 2 // SINGLE 1: FAUX RESPECT</span>
-                                <span class="clock-sub">Album 2 Intro Track // Out Now</span>
+                                <span class="clock-sub">Era 2 Lead Single // Out Now</span>
                             </div>
                             <div class="clock-timer">LIVE NOW ⚡</div>
                         </div>
@@ -1647,7 +1666,7 @@
                                 <span class="clock-label">ALBUM 2: SYSTEM RESTORE</span>
                                 <span class="clock-sub">13-Track LP // Q1 2027</span>
                             </div>
-                            <div class="clock-timer">MASTERING</div>
+                            <div class="clock-timer">MASTERED 13/13</div>
                         </div>
                     </div>
 
@@ -1720,14 +1739,14 @@
                     <div class="album-subtitle font-tech">The Architecture</div>
 
                     <div class="track-scroller">
-                        <div class="track-row live-single-2" role="link" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();trackAndOpen('https://release.landr.com/059442161541', 'tracklist-era2-single-1-faux-respect', 'Tracklist Click: Faux RESPECT');}" onclick="trackAndOpen('https://release.landr.com/059442161541', 'tracklist-era2-single-1-faux-respect', 'Tracklist Click: Faux RESPECT')" style="cursor: pointer;" title="Stream Faux RESPECT"><span class="track-title">Faux RESPECT (Turn the Lites Down Cut)</span></div>
                         <div class="track-row"><span class="track-title">Where the Machine Stops (Cold Boot)</span></div>
-                        <div class="track-row"><span class="track-title">The Prescribed Matrix</span></div>
                         <div class="track-row"><span class="track-title">Collateral Light</span></div>
+                        <div class="track-row"><span class="track-title">The Audacious Bacon-Wrapped Fable</span></div>
                         <div class="track-row"><span class="track-title">Selective Invasion (Becoming Strangers Again)</span></div>
-                        <div class="track-row upcoming-single" title="Era 2 Single 3 — Drops January 8, 2027"><span class="track-title">Least Privileged Heart (No Longer My Address) [JAN 8]</span></div>
+                        <div class="track-row upcoming-single" role="link" tabindex="0" onclick="trackAndOpen('https://release.landr.com/059442449731', 'tracklist-era2-single-3-lph', 'Tracklist Click: Least Privileged Heart Pre-Save')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();trackAndOpen('https://release.landr.com/059442449731', 'tracklist-era2-single-3-lph', 'Tracklist Click: Least Privileged Heart Pre-Save');}" style="cursor: pointer;" title="Pre-Save Least Privileged Heart — Drops January 8, 2027"><span class="track-title">Least Privileged Heart (No Longer My Address) [PRE-SAVE • JAN 8]</span></div>
                         <div class="track-row"><span class="track-title">Fabricated Gravitas (Lucid Delirium)</span></div>
                         <div class="track-row"><span class="track-title">Access Revoked (I Broke Free)</span></div>
+                        <div class="track-row live-single-2" role="link" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();trackAndOpen('https://release.landr.com/059442161541', 'tracklist-era2-single-1-faux-respect', 'Tracklist Click: Faux RESPECT');}" onclick="trackAndOpen('https://release.landr.com/059442161541', 'tracklist-era2-single-1-faux-respect', 'Tracklist Click: Faux RESPECT')" style="cursor: pointer;" title="Stream Faux RESPECT"><span class="track-title">Faux RESPECT (Turn the Lites Down Cut) [OUT NOW]</span></div>
                         <div class="track-row"><span class="track-title">Legacy By Design</span></div>
                         <div class="track-row"><span class="track-title">Quantum Decrypt (Tamagotchi Heart)</span></div>
                         <div class="track-row"><span class="track-title">Under My Control (Explicit)</span></div>
@@ -1737,9 +1756,10 @@
 
                     <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 8px;">
                         <a href="https://release.landr.com/059442161541" data-goatcounter-click="album2-btn-faux-respect" data-goatcounter-title="Album 2 Button: Stream Faux RESPECT" class="btn btn-primary" style="padding: 8px 10px; width: 100%; text-align: center; font-size: 0.75rem;" target="_blank" rel="noopener noreferrer">⚡ Single 1: "Faux RESPECT" [LIVE]</a>
-                        <a href="https://release.landr.com/059442520102" data-goatcounter-click="album2-btn-euphorically-bound" data-goatcounter-title="Album 2 Button: Stream Euphorically Bound" class="btn-album-presave font-tech" target="_blank" rel="noopener noreferrer">
-                            <span>✨ STREAM NOW: "EUPHORICALLY BOUND"</span>
-                            <span class="presave-sub">// ERA 2 SINGLE 2 • OUT NOW //</span>
+                        <a href="https://release.landr.com/059442520102" data-goatcounter-click="album2-btn-euphorically-bound" data-goatcounter-title="Album 2 Button: Stream Euphorically Bound" class="btn btn-primary" style="padding: 8px 10px; width: 100%; text-align: center; font-size: 0.75rem; background-color: var(--accent-gold); border-color: var(--accent-gold); color: #000; font-weight: bold;" target="_blank" rel="noopener noreferrer">✨ Single 2: "Euphorically Bound" [LIVE]</a>
+                        <a href="https://release.landr.com/059442449731" data-goatcounter-click="album2-btn-lph-presave" data-goatcounter-title="Album 2 Button: Pre-Save Least Privileged Heart" class="btn-album-presave font-tech" target="_blank" rel="noopener noreferrer">
+                            <span>💜 PRE-SAVE: "LEAST PRIVILEGED HEART"</span>
+                            <span class="presave-sub">// ERA 2 SINGLE 3 • DROPS JAN 8, 2027 //</span>
                         </a>
                     </div>
                 </div>
@@ -1811,10 +1831,10 @@
             <div class="transmissions-grid">
                 <!-- ERA 2: SYSTEM RESTORE CANVAS SHOWCASE -->
                 <div class="canvas-era-label" style="color: var(--accent-orange);">// ERA 2 VISUALS: SYSTEM RESTORE</div>
-                <div class="canvas-grid-2">
+                <div class="canvas-grid-3">
                     <a href="https://release.landr.com/059442161541" target="_blank" rel="noopener noreferrer" class="canvas-phone-mockup" style="border-color: var(--accent-orange); box-shadow: var(--glow-orange);" title="Click to Stream 'Faux RESPECT (Turn the Lites Down Cut)'" data-goatcounter-click="canvas-click-era2-faux-respect" data-goatcounter-title="Canvas Video Click: Era 2 Faux RESPECT">
                         <span class="canvas-spotify-pill">↗ STREAM NOW</span>
-                        <video class="canvas-video" autoplay loop muted playsinline poster="album2.jpg">
+                        <video class="canvas-video" autoplay loop muted playsinline preload="metadata" poster="album2.jpg">
                             <source src="fauxrespect.mp4" type="video/mp4">
                         </video>
                         <div style="position: absolute; bottom: 8px; left: 0; width: 100%; text-align: center; background: rgba(0,0,0,0.82); color: var(--accent-orange); font-size: 0.62rem; font-family: 'Space Mono', monospace; font-weight: bold; padding: 5px 0;">ERA 2 // SINGLE 1: FAUX RESPECT</div>
@@ -1822,10 +1842,18 @@
 
                     <a href="https://release.landr.com/059442520102" target="_blank" rel="noopener noreferrer" class="canvas-phone-mockup" style="border-color: var(--accent-gold); box-shadow: var(--glow-gold);" title="Click to Stream 'Euphorically Bound'" data-goatcounter-click="canvas-click-era2-euphorically-bound" data-goatcounter-title="Canvas Video Click: Era 2 Euphorically Bound Stream Now">
                         <span class="canvas-spotify-pill">↗ STREAM NOW</span>
-                        <video class="canvas-video" autoplay loop muted playsinline poster="album2.jpg">
+                        <video class="canvas-video" autoplay loop muted playsinline preload="metadata" poster="album2.jpg">
                             <source src="euphoricallybound.mp4" type="video/mp4">
                         </video>
                         <div style="position: absolute; bottom: 8px; left: 0; width: 100%; text-align: center; background: rgba(0,0,0,0.82); color: var(--accent-gold); font-size: 0.62rem; font-family: 'Space Mono', monospace; font-weight: bold; padding: 5px 0;">ERA 2 // SINGLE 2: EUPHORICALLY BOUND</div>
+                    </a>
+
+                    <a href="https://release.landr.com/059442449731" target="_blank" rel="noopener noreferrer" class="canvas-phone-mockup" style="border-color: var(--accent-pink); box-shadow: var(--glow-pink);" title="Click to Pre-Save 'Least Privileged Heart (No Longer My Address)' — Drops Jan 8, 2027" data-goatcounter-click="canvas-click-era2-lph" data-goatcounter-title="Canvas Video Click: Era 2 Least Privileged Heart Pre-Save">
+                        <span class="canvas-spotify-pill">↗ PRE-SAVE • JAN 8</span>
+                        <video class="canvas-video" autoplay loop muted playsinline preload="metadata" poster="leastprivilegedheart-poster.jpg">
+                            <source src="leastprivilegedheart.mp4" type="video/mp4">
+                        </video>
+                        <div style="position: absolute; bottom: 8px; left: 0; width: 100%; text-align: center; background: rgba(0,0,0,0.82); color: var(--accent-pink); font-size: 0.62rem; font-family: 'Space Mono', monospace; font-weight: bold; padding: 5px 0;">ERA 2 // SINGLE 3: LEAST PRIVILEGED HEART</div>
                     </a>
                 </div>
 
@@ -1834,16 +1862,15 @@
                 <div class="canvas-grid-4">
                     <a href="https://open.spotify.com/track/0OtrH7bAQAMrQ7OmDMam2y?si=3f9bc037cabb4ef0" target="_blank" rel="noopener noreferrer" class="canvas-phone-mockup" style="border-color: var(--accent-cyan); box-shadow: var(--glow-cyan);" title="Click to Stream 'Scars into Thunder' on Spotify" data-goatcounter-click="canvas-click-single-1-scars" data-goatcounter-title="Canvas Video Click: Single 1 Scars into Thunder">
                         <span class="canvas-spotify-pill">↗ STREAM ON SPOTIFY</span>
-                        <video class="canvas-video" autoplay loop muted playsinline poster="scars_into_thunder_thumbnail.png">
+                        <video class="canvas-video" autoplay loop muted playsinline preload="metadata" poster="scars-into-thunder.jpg">
                             <source src="ScarsIntoThunder.MP4" type="video/mp4">
-                            <source src="ScarsIntoThunder.mp4" type="video/mp4">
                         </video>
                         <div style="position: absolute; bottom: 8px; left: 0; width: 100%; text-align: center; background: rgba(0,0,0,0.82); color: var(--accent-cyan); font-size: 0.62rem; font-family: 'Space Mono', monospace; font-weight: bold; padding: 5px 0;">SINGLE 1: SCARS INTO THUNDER</div>
                     </a>
 
                     <a href="https://open.spotify.com/track/7fEgWI0mP3q0x1bcN6YpGU?si=dc17c4b184d64ff4" target="_blank" rel="noopener noreferrer" class="canvas-phone-mockup" style="border-color: var(--accent-orange); box-shadow: var(--glow-orange);" title="Click to Stream 'I'm Not Done Yet!' on Spotify" data-goatcounter-click="canvas-click-single-2-not-done-yet" data-goatcounter-title="Canvas Video Click: Single 2 Im Not Done Yet">
                         <span class="canvas-spotify-pill">↗ STREAM ON SPOTIFY</span>
-                        <video class="canvas-video" autoplay loop muted playsinline poster="album1.jpg">
+                        <video class="canvas-video" autoplay loop muted playsinline preload="metadata" poster="album1.jpg">
                             <source src="pup_stabile_im_not_done_yet_canvas.mp4" type="video/mp4">
                         </video>
                         <div style="position: absolute; bottom: 8px; left: 0; width: 100%; text-align: center; background: rgba(0,0,0,0.82); color: var(--accent-orange); font-size: 0.62rem; font-family: 'Space Mono', monospace; font-weight: bold; padding: 5px 0;">SINGLE 2: I'M NOT DONE YET!</div>
@@ -1851,7 +1878,7 @@
 
                     <a href="https://open.spotify.com/track/7pGreqDi9iWhasfH6oiFwu?si=66109c5d838b4ee8" target="_blank" rel="noopener noreferrer" class="canvas-phone-mockup" style="border-color: var(--accent-gold); box-shadow: var(--glow-gold);" title="Click to Stream 'Black Cloud (The Filter)' on Spotify" data-goatcounter-click="canvas-click-single-3-black-cloud" data-goatcounter-title="Canvas Video Click: Single 3 Black Cloud">
                         <span class="canvas-spotify-pill">↗ STREAM ON SPOTIFY</span>
-                        <video class="canvas-video" autoplay loop muted playsinline poster="BlackCloudArtWorkSmaller.png">
+                        <video class="canvas-video" autoplay loop muted playsinline preload="metadata" poster="BlackCloudArtWorkSmaller.png">
                             <source src="BlackCloud(TheFilter).mp4" type="video/mp4">
                         </video>
                         <div style="position: absolute; bottom: 8px; left: 0; width: 100%; text-align: center; background: rgba(0,0,0,0.82); color: var(--accent-gold); font-size: 0.62rem; font-family: 'Space Mono', monospace; font-weight: bold; padding: 5px 0;">SINGLE 3: BLACK CLOUD</div>
@@ -1859,7 +1886,7 @@
 
                     <a href="https://open.spotify.com/track/5il2zy8aAS8kkAYI5gGvic?si=d704fe5a11f34e96" target="_blank" rel="noopener noreferrer" class="canvas-phone-mockup" style="border-color: var(--accent-pink); box-shadow: var(--glow-pink);" title="Click to Stream 'Relapse (The Rage-Baited Mind)' on Spotify" data-goatcounter-click="canvas-click-single-4-relapse" data-goatcounter-title="Canvas Video Click: Single 4 Relapse">
                         <span class="canvas-spotify-pill">↗ STREAM ON SPOTIFY</span>
-                        <video class="canvas-video" autoplay loop muted playsinline poster="album1.jpg">
+                        <video class="canvas-video" autoplay loop muted playsinline preload="metadata" poster="album1.jpg">
                             <source src="Relapse.mp4" type="video/mp4">
                         </video>
                         <div style="position: absolute; bottom: 8px; left: 0; width: 100%; text-align: center; background: rgba(0,0,0,0.82); color: var(--accent-pink); font-size: 0.62rem; font-family: 'Space Mono', monospace; font-weight: bold; padding: 5px 0;">SINGLE 4: RELAPSE</div>
@@ -2099,6 +2126,7 @@
                 <div style="display: flex; flex-wrap: wrap; gap: 8px;">
                     <a href="https://release.landr.com/059442161541" target="_blank" rel="noopener noreferrer" class="btn-dsp orange">⚡ Era 2 Single 1: "Faux RESPECT" [OUT NOW]</a>
                     <a href="https://release.landr.com/059442520102" target="_blank" rel="noopener noreferrer" class="btn-dsp gold">✨ Era 2 Single 2: "Euphorically Bound" [OUT NOW]</a>
+                    <a href="https://release.landr.com/059442449731" target="_blank" rel="noopener noreferrer" class="btn-dsp pink">💜 Era 2 Single 3: "Least Privileged Heart" [PRE-SAVE • JAN 8]</a>
                     <a href="https://release.landr.com/991061592439" target="_blank" rel="noopener noreferrer" class="btn-dsp" style="border-color: var(--accent-cyan); color: var(--accent-cyan);">💿 Album 1: SYSTEM CRASH, Pt. 1</a>
                     <a href="https://open.spotify.com/track/0OtrH7bAQAMrQ7OmDMam2y?si=3f9bc037cabb4ef0" target="_blank" rel="noopener noreferrer" class="btn-dsp sp">Scars into Thunder</a>
                     <a href="https://open.spotify.com/track/7fEgWI0mP3q0x1bcN6YpGU?si=dc17c4b184d64ff4" target="_blank" rel="noopener noreferrer" class="btn-dsp sp">I'm Not Done Yet!</a>
