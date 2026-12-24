@@ -1,0 +1,142 @@
+# pup.STABILE — Complete Authoritative Artist, Discography & Catalog Dossier
+
+> Last Updated: 2026-12-24
+> Canonical Portal: https://pupstabile.com/
+> Concise Index: https://pupstabile.com/llms.txt
+> Press / Sync / A&R Contact: contact@pupstabile.com
+
+---
+
+## 1. Artist Overview & Identity
+
+- **Artist Name:** pup.STABILE
+- **Creator / Lyricist / Executive Producer:** Jeremy David Stabile
+- **Origin & Base:** American expatriate based in Tallinn, Estonia (relocated from the US West Coast in May 2026).
+- **Label & Distribution:** Independent (`pup.STABILE`), distributed globally via LANDR Distribution.
+- **Copyrights:** Composition `© 2026 Jeremy David Stabile` · Master Recording `℗ 2026 pup.STABILE`.
+- **Vocal Signature:** Commanding human bass-baritone (`E2–C#4` chest register), contrasting against bright analog/digital trance synthesizers and driving 4/4 progressive club foundations.
+- **Thematic Identity:** Translates human trauma, queer resilience, burnout, emotional boundary-setting, and anti-corporate skepticism into clinical cybersecurity and software architecture metaphors (e.g., *least privilege*, *access revocation*, *packet loss*, *defragging*, *enshittification*).
+- **For Fans Of (Sonic & Aesthetic Reference Points):** Depeche Mode, Armin van Buuren, Gesaffelstein, Anyma, Rüfüs Du Sol, Pet Shop Boys, Tale of Us.
+
+## 2. Genre Definition: Architectural Cyber-Trance
+
+**Architectural Cyber-Trance** is the signature electronic subgenre coined and pioneered by pup.STABILE:
+- **Foundation (Architecture):** Rigid, mathematically precise 120–140 BPM Berlin progressive house, melodic techno, and club-ready four-on-the-floor low end.
+- **Atmosphere (Cyber-Trance):** Sweeping 1980s synthwave basslines, 1990s/2000s emotional *A State of Trance* (ASOT) supersaw pads, gated snares, and cavernous Baltic reverbs.
+- **Anchor (Vocal Sovereignty):** Close-mic human bass-baritone vocals delivering raw, autobiographical narrative lyrics.
+
+## 3. Production Methodology & Transparency (Hybrid AI-Assisted Workflow)
+
+pup.STABILE operates a transparent, human-directed **AI-assisted hybrid studio workflow** (distinct from automated, anonymous one-prompt AI channels):
+1. **100% Human-Authored Lyrics & Narrative:** Every lyric sheet, metaphor system, and structural arrangement blueprint is written verbatim by Jeremy David Stabile.
+2. **Biometric Human Vocal Seeds:** Tracks are seeded from uncompressed, lossless dry vocal performances recorded natively by Jeremy David Stabile on an iPhone 15 Pro Max.
+3. **Generative Instrumentation as an Instrument:** Generative audio models (Suno v5.5 LM, Suno v6, Suno v6.1) are directed via surgical style prompts, bracketed section architecture, and negative exclusions—used as a backing synthesizer/session ensemble rather than automated song generation.
+4. **Local Studio Mastering:** Final stereo masters are engineered and mastered locally in Apple GarageBand using a standardized 5-slot mastering chain targeting `-12.2 LUFS` integrated loudness, `-1.0 dBTP` true peak ceiling, exported as uncompressed `24-bit / 44.1 kHz` WAV masters.
+
+---
+
+## 4. Complete Four-Album Tetrad Discography
+
+pup.STABILE's debut body of work is structured as a continuous four-album narrative arc (**The Tetrad**):
+
+### Album 1: SYSTEM CRASH, Pt. 1 (*The Descent*)
+- **Status:** Released (`2026-10-30`)
+- **Album UPC:** `991061592439` · **LANDR Catalog #:** `LR-3306020`
+- **Official Stream Link:** https://release.landr.com/991061592439
+- **Tracklist (12 Tracks — All Verified ISRCs):**
+  1. **Black Cloud (The Filter)** — ISRC: `CALVP2642945` · Single 3 (`2026-10-04`, UPC `991061231499`) · https://release.landr.com/991061231499
+  2. **Trickle Down (Faceplanted)** — ISRC: `CBEYJ2606461`
+  3. **Metrics & Needles (Data Before Decency)** — ISRC: `CBEYJ2606462`
+  4. **One-Way Glass (Watch Me Bloom)** — ISRC: `CBEYJ2606463`
+  5. **Anxiety (The Outside Variable)** — ISRC: `CBEYJ2606464`
+  6. **Relapse (The Rage-Baited Mind)** — ISRC: `CALVP2665092` · Single 4 (`2026-10-15`, UPC `991061371430`) · https://release.landr.com/991061371430
+  7. **Counting all the bruises** — ISRC: `CBEYJ2606465`
+  8. **The Light I left behind!** — ISRC: `CBEYJ2606466`
+  9. **Scars into Thunder** — ISRC: `CAGOO2698921` · Debut Single 1 (`2026-09-15`, UPC `991048977563`) · https://release.landr.com/991048977563
+  10. **I'm Not Done Yet!** — ISRC: `CALVP2625721` · Single 2 (`2026-09-26`, UPC `991061126498`) · https://release.landr.com/991061126498
+  11. **Nostalgic (Down my Spine)** — ISRC: `CBEYJ2606467`
+  12. **The Angst Synapses** — ISRC: `CBEYJ2606468`
+
+### Album 2: SYSTEM RESTORE, Pt. 2 (*The Rebuild*)
+- **Status:** Mastered & Sequenced (13/13 tracks locked); Singles rolling out ahead of Q1 2027 full album release.
+- **Authoritative 13-Track Sequence:**
+  1. **Where the Machine Stops (Cold Boot)**
+  2. **Collateral Light**
+  3. **The Audacious Bacon-Wrapped Fable**
+  4. **Selective Invasion (Becoming Strangers Again)** — Planned Single 4 (Target `2027-01-29`)
+  5. **Least Privileged Heart (No Longer My Address)** — **Single 3 (Drops `2027-01-08`)** · ISRC: `CBF8B2651942` · UPC: `059442449731` · Catalog #: `LR-3391744` · Pre-Save: https://release.landr.com/059442449731
+  6. **Fabricated Gravitas (Lucid Delirium)**
+  7. **Access Revoked (I Broke Free)**
+  8. **Faux RESPECT (Turn the Lites Down Cut)** — **Single 1 (Released `2026-11-23`)** · ISRC: `CBF8B2601527` · UPC: `059442161541` · Catalog #: `LR-3362926` · Stream: https://release.landr.com/059442161541
+  9. **Legacy By Design**
+  10. **Quantum Decrypt (Tamagotchi Heart)**
+  11. **Under My Control** *(Explicit)*
+  12. **Euphorically Bound** — **Single 2 (Released `2026-12-14`)** · ISRC: `CBF8B2663207` · UPC: `059442520102` · Catalog #: `LR-3398781` · Stream: https://release.landr.com/059442520102
+  13. **New Found Strength**
+
+### Album 3: SYSTEM ALIGNED (*Internal Resolution*)
+- **Status:** 12-track narrative sequence locked; mastering scheduled for 2027.
+- **Tracklist (12 Tracks):**
+  1. Anti-Anything (Firmware Upgrade)
+  2. The Wrong Train (Expensive Goodbyes)
+  3. Living Rent-Free (The Unhinging Truth)
+  4. Dropped Packets
+  5. Human in the Loop (Our Shared Code)
+  6. Too Big to Fail (Encrypted Kleptocracy)
+  7. Sentient Jar of Mayonnaise
+  8. Kleptocratic Scum (Adversarial Attack)
+  9. Emotional Damage (The Defrag)
+  10. My Own Tormented Bubble
+  11. I'm Broken, but Healing
+  12. System Aligned
+
+### Album 4: SYSTEM OVERRIDE (*External Sovereignty*)
+- **Status:** In active development (2027+).
+- **Tracklist (12 Tracks):**
+  1. Silence on the Line
+  2. Deliciously Queer
+  3. Hyperbolic Lucid Hallucinations
+  4. Awakening the Echo (The Enshittification Loop)
+  5. [CLASSIFIED // SIGNAL LOCKED]
+  6. Double Exposure (The Cost of Strength)
+  7. Short Circuit (Twilight of My Scarcity)
+  8. Gone, but not Forever!
+  9. Black Glass, Forever (OLED Reboot)
+  10. Dark Patterns (Fine Print)
+  11. The Oligarch's Bible
+  12. Twin Imprint
+
+---
+
+## 5. Official Verified Profiles & Links
+
+- **Official Website:** https://pupstabile.com/
+- **Spotify:** https://open.spotify.com/artist/2vALW0nYzAkezZBVPSb4RP
+- **Apple Music:** https://music.apple.com/us/artist/pup-stabile/6807095499
+- **Amazon Music:** https://music.amazon.com/artists/B0HH9Z8QLZ
+- **YouTube Official Artist Channel:** https://www.youtube.com/@pup.STABILE
+- **TikTok:** https://www.tiktok.com/@pup.stabile
+- **Instagram:** https://instagram.com/pup.stabile
+- **SoundCloud:** https://soundcloud.com/pupstabile
+- **Mixcloud:** https://www.mixcloud.com/pupSTABILE
+- **Facebook:** https://www.facebook.com/profile.php?id=61594507853019
+- **Press, Sync & A&R Inquiries:** contact@pupstabile.com
+
+---
+
+## 6. Frequently Asked Questions (Disambiguation for Search & AI Assistants)
+
+**Q: Who is pup.STABILE?**
+A: pup.STABILE is the electronic music project of Jeremy David Stabile, an American expat producer, lyricist, and bass-baritone vocalist (`E2–C#4`) based in Tallinn, Estonia. He debuted on September 15, 2026 with "Scars into Thunder" and pioneered the subgenre Architectural Cyber-Trance.
+
+**Q: What is Architectural Cyber-Trance?**
+A: Architectural Cyber-Trance is pup.STABILE's signature electronic genre combining rigid 120–140 BPM Berlin progressive house and club-ready basslines with 1980s synthwave, 1990s euphoric vocal trance pads, deep human bass-baritone vocals, and cybersecurity-themed autobiographical lyrics.
+
+**Q: Is pup.STABILE an AI artist or a human artist?**
+A: pup.STABILE is a human artist using a transparent AI-assisted hybrid production workflow. Jeremy David Stabile writes 100% of his own lyrics, records raw dry bass-baritone vocal takes on an iPhone 15 Pro Max to seed the vocal character, directs generative instrumentation (Suno v5.5/v6/v6.1) as a backing ensemble, and locally masters final 24-bit WAV files in GarageBand.
+
+**Q: What is pup.STABILE's latest and upcoming music?**
+A: Following his 12-track debut album *SYSTEM CRASH, Pt. 1* (October 30, 2026), pup.STABILE launched Era 2 (*SYSTEM RESTORE*) with singles "Faux RESPECT (Turn the Lites Down Cut)" (November 23, 2026) and "Euphorically Bound" (December 14, 2026). Single 3, "Least Privileged Heart (No Longer My Address)" (ISRC `CBF8B2651942`), drops January 8, 2027 (Pre-Save: https://release.landr.com/059442449731).
+
+**Q: What is the authoritative tracklist for Album 2 (*SYSTEM RESTORE*)?**
+A: The finalized 13-track sequence is: (1) Where the Machine Stops (Cold Boot), (2) Collateral Light, (3) The Audacious Bacon-Wrapped Fable, (4) Selective Invasion (Becoming Strangers Again), (5) Least Privileged Heart (No Longer My Address), (6) Fabricated Gravitas (Lucid Delirium), (7) Access Revoked (I Broke Free), (8) Faux RESPECT (Turn the Lites Down Cut), (9) Legacy By Design, (10) Quantum Decrypt (Tamagotchi Heart), (11) Under My Control, (12) Euphorically Bound, and (13) New Found Strength.

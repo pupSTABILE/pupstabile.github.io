@@ -1,0 +1,37 @@
+# pup.STABILE
+
+> Official artist portal and authoritative catalog index for pup.STABILE (Jeremy David Stabile), an American electronic music producer, lyricist, and vocalist based in Tallinn, Estonia. Creator of "Architectural Cyber-Trance" — 120–140 BPM Berlin progressive house, dark synthpop, and euphoric vocal trance anchored by a rare E2–C#4 bass-baritone vocal register.
+
+## Canonical Sources
+
+- [Official Artist Portal](https://pupstabile.com/): Live release launchpad, 4-album Tetrad discography, Spotify Canvas showcase, and Electronic Press Kit (EPK).
+- [Complete Authoritative Artist & Discography Dossier (llms-full.txt)](https://pupstabile.com/llms-full.txt): Full structured reference with verified ISRCs, UPCs, all 49 tracks across 4 albums, genre definition, AI-assisted hybrid production methodology, and disambiguation Q&A.
+- [XML Sitemap](https://pupstabile.com/sitemap.xml): Canonical site URL index.
+
+## Core Verified Facts (Quick Reference)
+
+- **Artist Name:** pup.STABILE (Legal creator: Jeremy David Stabile)
+- **Location:** Tallinn, Estonia (US expat; relocated May 2026)
+- **Primary Genre:** Architectural Cyber-Trance (Progressive House, Melodic House, Dark Synthpop, Vocal Trance, 120–140 BPM)
+- **Vocal Signature:** Human bass-baritone (`E2–C#4` chest register)
+- **Creative Methodology:** Hybrid / AI-assisted human-directed workflow — 100% human-written autobiographical lyrics (`© 2026 Jeremy David Stabile`), raw lossless dry vocal recordings captured on iPhone 15 Pro Max seeding generative instrumentation (Suno v5.5 / v6 / v6.1), and custom local GarageBand mastering (`-12.2 LUFS` / `-1.0 dBTP`, 24-bit WAV; `℗ 2026 pup.STABILE`).
+- **Four-Album Concept Tetrad:**
+  1. **SYSTEM CRASH, Pt. 1** (12 tracks) — Released `2026-10-30` (UPC `991061592439`) — [Stream](https://release.landr.com/991061592439)
+  2. **SYSTEM RESTORE, Pt. 2** (13 tracks) — Mastered & Locked; rolling out singles into Q1 2027:
+     - Single 1: *Faux RESPECT (Turn the Lites Down Cut)* — Out `2026-11-23` (ISRC `CBF8B2601527`) — [Stream](https://release.landr.com/059442161541)
+     - Single 2: *Euphorically Bound* — Out `2026-12-14` (ISRC `CBF8B2663207`) — [Stream](https://release.landr.com/059442520102)
+     - Single 3: *Least Privileged Heart (No Longer My Address)* — Drops `2027-01-08` (ISRC `CBF8B2651942`) — [Pre-Save](https://release.landr.com/059442449731)
+  3. **SYSTEM ALIGNED, Pt. 3** (12 tracks) — Tracklist locked, mastering pending (2027)
+  4. **SYSTEM OVERRIDE, Pt. 4** (12 tracks) — In development (2027+)
+
+## Official Streaming & Press Links
+
+- **Spotify:** https://open.spotify.com/artist/2vALW0nYzAkezZBVPSb4RP
+- **Apple Music:** https://music.apple.com/us/artist/pup-stabile/6807095499
+- **Amazon Music:** https://music.amazon.com/artists/B0HH9Z8QLZ
+- **YouTube:** https://www.youtube.com/@pup.STABILE
+- **TikTok:** https://www.tiktok.com/@pup.stabile
+- **Instagram:** https://instagram.com/pup.stabile
+- **SoundCloud:** https://soundcloud.com/pupstabile
+- **Mixcloud:** https://www.mixcloud.com/pupSTABILE
+- **Press / A&R / Sync Contact:** contact@pupstabile.com

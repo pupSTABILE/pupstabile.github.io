@@ -7,6 +7,8 @@
     <meta name="description" content="Official portal of pup.STABILE. Architectural Cyber-Trance and 126–132 BPM progressive house & vocal trance anchored by a rare E2–C#4 bass-baritone vocal register. Stream Euphorically Bound now & countdown to Least Privileged Heart (Jan 8, 2027).">
 
     <link rel="canonical" href="https://pupstabile.com/">
+    <link rel="alternate" type="text/plain" title="LLMs.txt — pup.STABILE AI Index" href="https://pupstabile.com/llms.txt">
+    <link rel="alternate" type="text/plain" title="LLMs Full — pup.STABILE Complete Discography Dossier" href="https://pupstabile.com/llms-full.txt">
     <meta name="theme-color" content="#05070c">
 
     <!-- Open Graph / Facebook / Discord / iMessage Meta Tags -->
@@ -43,105 +45,294 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- JSON-LD MusicGroup Structured Data for Google Knowledge Graph -->
+    <!-- JSON-LD Structured Data Graph (Knowledge Graph + Rich Results + AI Search Grounding) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "MusicGroup",
-      "@id": "https://pupstabile.com/#artist",
-      "name": "pup.STABILE",
-      "alternateName": "Jeremy David Stabile",
-      "url": "https://pupstabile.com/",
-      "image": "https://pupstabile.com/pupstabile_profile_photo_v2.png",
-      "logo": "https://pupstabile.com/pup_stabile_apple_music_artist_logo_v5_cropped.png",
-      "description": "Electronic music producer and vocalist creating Architectural Cyber-Trance and 126–132 BPM progressive house & vocal trance anchored by a rare E2–C#4 bass-baritone vocal register. Based in Tallinn, Estonia.",
-      "genre": [
-        "Architectural Cyber-Trance",
-        "Progressive Trance",
-        "Progressive House",
-        "Dark Synthpop",
-        "Electronic",
-        "Trance"
-      ],
-      "foundingLocation": {
-        "@type": "Place",
-        "name": "Tallinn, Estonia"
-      },
-      "email": "contact@pupstabile.com",
-      "sameAs": [
-        "https://open.spotify.com/artist/2vALW0nYzAkezZBVPSb4RP",
-        "https://music.apple.com/us/artist/pup-stabile/6807095499",
-        "https://music.amazon.com/artists/B0HH9Z8QLZ",
-        "https://www.youtube.com/@pup.STABILE",
-        "https://www.tiktok.com/@pup.stabile",
-        "https://soundcloud.com/pupstabile",
-        "https://www.mixcloud.com/pupSTABILE",
-        "https://instagram.com/pup.stabile",
-        "https://www.facebook.com/profile.php?id=61594507853019"
-      ],
-      "album": [
+      "@graph": [
         {
-          "@type": "MusicAlbum",
-          "name": "SYSTEM CRASH",
-          "albumProductionType": "https://schema.org/StudioAlbum",
-          "datePublished": "2026-10-30",
-          "image": "https://pupstabile.com/album1.jpg",
-          "url": "https://release.landr.com/991061592439"
+          "@type": "WebSite",
+          "@id": "https://pupstabile.com/#website",
+          "url": "https://pupstabile.com/",
+          "name": "pup.STABILE Official Portal",
+          "description": "Official artist portal, 4-album discography, Spotify Canvas showcase, and EPK for pup.STABILE (Architectural Cyber-Trance, Tallinn, Estonia).",
+          "inLanguage": "en",
+          "publisher": { "@id": "https://pupstabile.com/#artist" }
         },
         {
-          "@type": "MusicAlbum",
-          "name": "SYSTEM RESTORE",
-          "albumProductionType": "https://schema.org/StudioAlbum",
-          "datePublished": "2027-Q1",
-          "image": "https://pupstabile.com/album2.jpg",
-          "url": "https://pupstabile.com/#albums"
-        }
-      ],
-      "track": [
-        {
-          "@type": "MusicRecording",
-          "name": "Faux RESPECT (Turn the Lites Down Cut)",
-          "isrcCode": "CBF8B2601527",
-          "datePublished": "2026-11-23",
-          "url": "https://release.landr.com/059442161541"
+          "@type": "Person",
+          "@id": "https://pupstabile.com/#person",
+          "name": "Jeremy David Stabile",
+          "alternateName": "pup.STABILE",
+          "jobTitle": "Electronic Music Producer, Lyricist & Vocalist",
+          "homeLocation": {
+            "@type": "Place",
+            "name": "Tallinn, Estonia"
+          },
+          "knowsAbout": [
+            "Architectural Cyber-Trance",
+            "Progressive House",
+            "Vocal Trance",
+            "Dark Synthpop",
+            "Cybersecurity Metaphors in Electronic Music",
+            "Hybrid AI-Assisted Music Production"
+          ],
+          "url": "https://pupstabile.com/",
+          "sameAs": [
+            "https://open.spotify.com/artist/2vALW0nYzAkezZBVPSb4RP",
+            "https://music.apple.com/us/artist/pup-stabile/6807095499",
+            "https://www.youtube.com/@pup.STABILE"
+          ]
         },
         {
-          "@type": "MusicRecording",
-          "name": "Euphorically Bound",
-          "isrcCode": "CBF8B2663207",
-          "datePublished": "2026-12-14",
-          "url": "https://release.landr.com/059442520102"
+          "@type": "MusicGroup",
+          "@id": "https://pupstabile.com/#artist",
+          "name": "pup.STABILE",
+          "alternateName": "Jeremy David Stabile",
+          "founder": { "@id": "https://pupstabile.com/#person" },
+          "member": { "@id": "https://pupstabile.com/#person" },
+          "url": "https://pupstabile.com/",
+          "image": "https://pupstabile.com/pupstabile_profile_photo_v2.png",
+          "logo": "https://pupstabile.com/pup_stabile_apple_music_artist_logo_v5_cropped.png",
+          "description": "Electronic music producer, lyricist, and vocalist creating Architectural Cyber-Trance — 120–140 BPM progressive house, dark synthpop, and vocal trance anchored by a rare E2–C#4 human bass-baritone vocal register. Based in Tallinn, Estonia.",
+          "genre": [
+            "Architectural Cyber-Trance",
+            "Progressive Trance",
+            "Progressive House",
+            "Melodic House",
+            "Dark Synthpop",
+            "Electronic",
+            "Trance"
+          ],
+          "foundingDate": "2026-09-15",
+          "foundingLocation": {
+            "@type": "Place",
+            "name": "Tallinn, Estonia"
+          },
+          "email": "contact@pupstabile.com",
+          "sameAs": [
+            "https://open.spotify.com/artist/2vALW0nYzAkezZBVPSb4RP",
+            "https://music.apple.com/us/artist/pup-stabile/6807095499",
+            "https://music.amazon.com/artists/B0HH9Z8QLZ",
+            "https://www.youtube.com/@pup.STABILE",
+            "https://www.tiktok.com/@pup.stabile",
+            "https://soundcloud.com/pupstabile",
+            "https://www.mixcloud.com/pupSTABILE",
+            "https://instagram.com/pup.stabile",
+            "https://www.facebook.com/profile.php?id=61594507853019"
+          ],
+          "album": [
+            {
+              "@type": "MusicAlbum",
+              "@id": "https://pupstabile.com/#album-system-crash",
+              "name": "SYSTEM CRASH, Pt. 1",
+              "alternateName": "SYSTEM CRASH",
+              "albumProductionType": "https://schema.org/StudioAlbum",
+              "numTracks": 12,
+              "datePublished": "2026-10-30",
+              "identifier": "UPC:991061592439",
+              "image": "https://pupstabile.com/album1.jpg",
+              "url": "https://release.landr.com/991061592439"
+            },
+            {
+              "@type": "MusicAlbum",
+              "@id": "https://pupstabile.com/#album-system-restore",
+              "name": "SYSTEM RESTORE, Pt. 2",
+              "alternateName": "SYSTEM RESTORE",
+              "albumProductionType": "https://schema.org/StudioAlbum",
+              "numTracks": 13,
+              "datePublished": "2027",
+              "image": "https://pupstabile.com/album2.jpg",
+              "url": "https://pupstabile.com/#albums"
+            },
+            {
+              "@type": "MusicAlbum",
+              "@id": "https://pupstabile.com/#album-system-aligned",
+              "name": "SYSTEM ALIGNED",
+              "albumProductionType": "https://schema.org/StudioAlbum",
+              "numTracks": 12,
+              "datePublished": "2027",
+              "image": "https://pupstabile.com/album3.jpg",
+              "url": "https://pupstabile.com/#albums"
+            },
+            {
+              "@type": "MusicAlbum",
+              "@id": "https://pupstabile.com/#album-system-override",
+              "name": "SYSTEM OVERRIDE",
+              "albumProductionType": "https://schema.org/StudioAlbum",
+              "numTracks": 12,
+              "image": "https://pupstabile.com/pup_stabile_album_4_system_override_cover_v2.jpg",
+              "url": "https://pupstabile.com/#albums"
+            }
+          ],
+          "track": [
+            {
+              "@type": "MusicRecording",
+              "name": "Least Privileged Heart (No Longer My Address)",
+              "isrcCode": "CBF8B2651942",
+              "datePublished": "2027-01-08",
+              "inAlbum": { "@id": "https://pupstabile.com/#album-system-restore" },
+              "url": "https://release.landr.com/059442449731"
+            },
+            {
+              "@type": "MusicRecording",
+              "name": "Euphorically Bound",
+              "isrcCode": "CBF8B2663207",
+              "datePublished": "2026-12-14",
+              "inAlbum": { "@id": "https://pupstabile.com/#album-system-restore" },
+              "url": "https://release.landr.com/059442520102"
+            },
+            {
+              "@type": "MusicRecording",
+              "name": "Faux RESPECT (Turn the Lites Down Cut)",
+              "isrcCode": "CBF8B2601527",
+              "datePublished": "2026-11-23",
+              "inAlbum": { "@id": "https://pupstabile.com/#album-system-restore" },
+              "url": "https://release.landr.com/059442161541"
+            },
+            {
+              "@type": "MusicRecording",
+              "name": "Black Cloud (The Filter)",
+              "isrcCode": "CALVP2642945",
+              "datePublished": "2026-10-04",
+              "inAlbum": { "@id": "https://pupstabile.com/#album-system-crash" },
+              "url": "https://open.spotify.com/track/7pGreqDi9iWhasfH6oiFwu"
+            },
+            {
+              "@type": "MusicRecording",
+              "name": "Trickle Down (Faceplanted)",
+              "isrcCode": "CBEYJ2606461",
+              "datePublished": "2026-10-30",
+              "inAlbum": { "@id": "https://pupstabile.com/#album-system-crash" },
+              "url": "https://release.landr.com/991061592439"
+            },
+            {
+              "@type": "MusicRecording",
+              "name": "Metrics & Needles (Data Before Decency)",
+              "isrcCode": "CBEYJ2606462",
+              "datePublished": "2026-10-30",
+              "inAlbum": { "@id": "https://pupstabile.com/#album-system-crash" },
+              "url": "https://release.landr.com/991061592439"
+            },
+            {
+              "@type": "MusicRecording",
+              "name": "One-Way Glass (Watch Me Bloom)",
+              "isrcCode": "CBEYJ2606463",
+              "datePublished": "2026-10-30",
+              "inAlbum": { "@id": "https://pupstabile.com/#album-system-crash" },
+              "url": "https://release.landr.com/991061592439"
+            },
+            {
+              "@type": "MusicRecording",
+              "name": "Anxiety (The Outside Variable)",
+              "isrcCode": "CBEYJ2606464",
+              "datePublished": "2026-10-30",
+              "inAlbum": { "@id": "https://pupstabile.com/#album-system-crash" },
+              "url": "https://release.landr.com/991061592439"
+            },
+            {
+              "@type": "MusicRecording",
+              "name": "Relapse (The Rage-Baited Mind)",
+              "isrcCode": "CALVP2665092",
+              "datePublished": "2026-10-15",
+              "inAlbum": { "@id": "https://pupstabile.com/#album-system-crash" },
+              "url": "https://open.spotify.com/track/5il2zy8aAS8kkAYI5gGvic"
+            },
+            {
+              "@type": "MusicRecording",
+              "name": "Counting all the bruises",
+              "isrcCode": "CBEYJ2606465",
+              "datePublished": "2026-10-30",
+              "inAlbum": { "@id": "https://pupstabile.com/#album-system-crash" },
+              "url": "https://release.landr.com/991061592439"
+            },
+            {
+              "@type": "MusicRecording",
+              "name": "The Light I left behind!",
+              "isrcCode": "CBEYJ2606466",
+              "datePublished": "2026-10-30",
+              "inAlbum": { "@id": "https://pupstabile.com/#album-system-crash" },
+              "url": "https://release.landr.com/991061592439"
+            },
+            {
+              "@type": "MusicRecording",
+              "name": "Scars into Thunder",
+              "isrcCode": "CAGOO2698921",
+              "datePublished": "2026-09-15",
+              "inAlbum": { "@id": "https://pupstabile.com/#album-system-crash" },
+              "url": "https://open.spotify.com/track/0OtrH7bAQAMrQ7OmDMam2y"
+            },
+            {
+              "@type": "MusicRecording",
+              "name": "I'm Not Done Yet!",
+              "isrcCode": "CALVP2625721",
+              "datePublished": "2026-09-26",
+              "inAlbum": { "@id": "https://pupstabile.com/#album-system-crash" },
+              "url": "https://open.spotify.com/track/7fEgWI0mP3q0x1bcN6YpGU"
+            },
+            {
+              "@type": "MusicRecording",
+              "name": "Nostalgic (Down my Spine)",
+              "isrcCode": "CBEYJ2606467",
+              "datePublished": "2026-10-30",
+              "inAlbum": { "@id": "https://pupstabile.com/#album-system-crash" },
+              "url": "https://release.landr.com/991061592439"
+            },
+            {
+              "@type": "MusicRecording",
+              "name": "The Angst Synapses",
+              "isrcCode": "CBEYJ2606468",
+              "datePublished": "2026-10-30",
+              "inAlbum": { "@id": "https://pupstabile.com/#album-system-crash" },
+              "url": "https://release.landr.com/991061592439"
+            }
+          ]
         },
         {
-          "@type": "MusicRecording",
-          "name": "Least Privileged Heart (No Longer My Address)",
-          "isrcCode": "CBF8B2651942",
-          "datePublished": "2027-01-08",
-          "url": "https://release.landr.com/059442449731"
-        },
-        {
-          "@type": "MusicRecording",
-          "name": "Scars into Thunder",
-          "isrcCode": "CAGOO2698921",
-          "url": "https://open.spotify.com/track/0OtrH7bAQAMrQ7OmDMam2y"
-        },
-        {
-          "@type": "MusicRecording",
-          "name": "I'm Not Done Yet!",
-          "isrcCode": "CALVP2625721",
-          "url": "https://open.spotify.com/track/7fEgWI0mP3q0x1bcN6YpGU"
-        },
-        {
-          "@type": "MusicRecording",
-          "name": "Black Cloud (The Filter)",
-          "isrcCode": "CALVP2642945",
-          "url": "https://open.spotify.com/track/7pGreqDi9iWhasfH6oiFwu"
-        },
-        {
-          "@type": "MusicRecording",
-          "name": "Relapse (The Rage-Baited Mind)",
-          "isrcCode": "CALVP2665092",
-          "url": "https://open.spotify.com/track/5il2zy8aAS8kkAYI5gGvic"
+          "@type": "FAQPage",
+          "@id": "https://pupstabile.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Who is pup.STABILE?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "pup.STABILE is the electronic music project of Jeremy David Stabile, an American expat producer, lyricist, and bass-baritone vocalist (E2–C#4) based in Tallinn, Estonia. He debuted on September 15, 2026 with Scars into Thunder and created the subgenre Architectural Cyber-Trance."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is Architectural Cyber-Trance?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Architectural Cyber-Trance is pup.STABILE's signature subgenre blending rigid 120–140 BPM Berlin progressive house and club basslines with 80s synthwave, 90s euphoric vocal trance pads, deep human bass-baritone vocals, and cybersecurity-themed autobiographical lyrics."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does pup.STABILE produce music?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "pup.STABILE uses a transparent human-directed hybrid workflow: 100% human-written lyrics by Jeremy David Stabile, uncompressed lossless dry vocal seeds recorded natively on iPhone 15 Pro Max, AI-assisted generative instrumentation (Suno v5.5/v6/v6.1) treated as a backing band, and local studio mastering in GarageBand (-12.2 LUFS, -1.0 dBTP, 24-bit WAV)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are the four albums in the pup.STABILE Tetrad?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The four-album Tetrad consists of: (1) SYSTEM CRASH, Pt. 1 (12 tracks, released Oct 30, 2026, UPC 991061592439), (2) SYSTEM RESTORE, Pt. 2 (13 tracks, Q1 2027, featuring Faux RESPECT, Euphorically Bound, and Least Privileged Heart), (3) SYSTEM ALIGNED (12 tracks, locked for 2027), and (4) SYSTEM OVERRIDE (12 tracks, in development)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When does Least Privileged Heart (No Longer My Address) release?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Least Privileged Heart (No Longer My Address) (ISRC CBF8B2651942, UPC 059442449731), the third single from SYSTEM RESTORE, releases January 8, 2027 and is available to pre-save at https://release.landr.com/059442449731."
+              }
+            }
+          ]
         }
       ]
     }
@@ -2126,7 +2317,7 @@
                 <div style="display: flex; flex-wrap: wrap; gap: 8px;">
                     <a href="https://release.landr.com/059442161541" target="_blank" rel="noopener noreferrer" class="btn-dsp orange">⚡ Era 2 Single 1: "Faux RESPECT" [OUT NOW]</a>
                     <a href="https://release.landr.com/059442520102" target="_blank" rel="noopener noreferrer" class="btn-dsp gold">✨ Era 2 Single 2: "Euphorically Bound" [OUT NOW]</a>
-                    <a href="https://release.landr.com/059442449731" target="_blank" rel="noopener noreferrer" class="btn-dsp pink">💜 Era 2 Single 3: "Least Privileged Heart" [PRE-SAVE • JAN 8]</a>
+                    <a href="https://release.landr.com/059442449731" target="_blank" rel="noopener noreferrer" class="btn-dsp pink" data-goatcounter-click="modal-epk-lph-presave" data-goatcounter-title="EPK Modal: Pre-Save Least Privileged Heart">💜 Era 2 Single 3: "Least Privileged Heart" [PRE-SAVE • JAN 8]</a>
                     <a href="https://release.landr.com/991061592439" target="_blank" rel="noopener noreferrer" class="btn-dsp" style="border-color: var(--accent-cyan); color: var(--accent-cyan);">💿 Album 1: SYSTEM CRASH, Pt. 1</a>
                     <a href="https://open.spotify.com/track/0OtrH7bAQAMrQ7OmDMam2y?si=3f9bc037cabb4ef0" target="_blank" rel="noopener noreferrer" class="btn-dsp sp">Scars into Thunder</a>
                     <a href="https://open.spotify.com/track/7fEgWI0mP3q0x1bcN6YpGU?si=dc17c4b184d64ff4" target="_blank" rel="noopener noreferrer" class="btn-dsp sp">I'm Not Done Yet!</a>

@@ -1,4 +1,36 @@
+# pupstabile.com — Search & AI Discovery Crawler Policy
+# Open indexing for traditional search engines and AI search / answer agents.
+
 User-agent: *
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://pupstabile.com/sitemap.xml
+# Authoritative AI/LLM Knowledge Index: https://pupstabile.com/llms.txt
+# Complete AI/LLM Discography Dossier: https://pupstabile.com/llms-full.txt
